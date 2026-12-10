@@ -1,0 +1,219 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-heading: var(--font-sans);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-brand-ink: var(--brand-ink);
+  --color-sage-ink: var(--sage-ink);
+  --color-coral: var(--coral);
+  --color-sage: var(--sage);
+  --color-lavender: var(--lavender);
+  --color-stone-pill: var(--stone);
+  --color-stone-pill-foreground: var(--stone-foreground);
+  --font-hand: var(--font-hand);
+  --shadow-soft: var(--shadow-soft);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+/* ============================================================================
+   FBN theme — warm two-colour system: Coral (primary actions) + Sage (secondary),
+   on warm paper (light) or warm stone (dark). Never pure white/black.
+   ========================================================================== */
+:root {
+  --coral: #ffb7b2;
+  --sage: #e8efe8;
+  --lavender: #efedf4;
+  --blush: #ffe4e1;
+  --lilac: #e6e6fa;
+
+  --background: #fdfcf8;
+  --foreground: #292524;
+  --card: #ffffff;
+  --card-foreground: #292524;
+  --popover: #ffffff;
+  --popover-foreground: #292524;
+  --primary: var(--coral);
+  --primary-foreground: #292524;
+  --secondary: var(--sage);
+  --secondary-foreground: #33483a;
+  --muted: #f4f2ec;
+  --muted-foreground: #78716c;
+  --accent: var(--lavender);
+  --accent-foreground: #292524;
+  --destructive: #dc2626;
+  --border: #e9e6e1;
+  --input: #e2dfda;
+  --ring: #f49a93;
+  --brand-ink: #b4473c;   /* coral that is readable as text/icons on paper (5:1) */
+  --sage-ink: #4b6b52;
+  --stone: #292524;       /* dark pill buttons */
+  --stone-foreground: #fdfcf8;
+  --chart-1: #ffb7b2;
+  --chart-2: #9fbfa4;
+  --chart-3: #b7aed6;
+  --chart-4: #f2c57c;
+  --chart-5: #78716c;
+  --radius: 1rem;
+  --shadow-soft: 0 4px 20px -2px rgb(0 0 0 / 0.05);
+  --sidebar: #f7f5f0;
+  --sidebar-foreground: #292524;
+  --sidebar-primary: var(--coral);
+  --sidebar-primary-foreground: #292524;
+  --sidebar-accent: #edf2ed;
+  --sidebar-accent-foreground: #292524;
+  --sidebar-border: #ece9e4;
+  --sidebar-ring: #f49a93;
+  --grain-opacity: 0.35;
+  --blob-opacity: 0.6;
+}
+
+.dark {
+  --background: #1c1917;
+  --foreground: #f5f1ec;
+  --card: #25211f;
+  --card-foreground: #f5f1ec;
+  --popover: #2a2623;
+  --popover-foreground: #f5f1ec;
+  --primary: var(--coral);
+  --primary-foreground: #292524;
+  --secondary: #2c3a30;
+  --secondary-foreground: #d4e4d5;
+  --muted: #2b2724;
+  --muted-foreground: #a8a29e;
+  --accent: #322e3a;
+  --accent-foreground: #f5f1ec;
+  --destructive: #f87171;
+  --border: #3a3431;
+  --input: #46403b;
+  --ring: #ffb7b2;
+  --brand-ink: #ffb7b2;
+  --sage-ink: #a7c4ab;
+  --stone: #f5f1ec;
+  --stone-foreground: #1c1917;
+  --shadow-soft: 0 4px 24px -4px rgb(0 0 0 / 0.35);
+  --sidebar: #201c1a;
+  --sidebar-foreground: #f5f1ec;
+  --sidebar-primary: var(--coral);
+  --sidebar-primary-foreground: #292524;
+  --sidebar-accent: #2c3a30;
+  --sidebar-accent-foreground: #f5f1ec;
+  --sidebar-border: #332e2b;
+  --sidebar-ring: #ffb7b2;
+  --grain-opacity: 0.12;
+  --blob-opacity: 0.12;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply font-sans;
+  }
+}
+/* ---- Friends Business Network additions ---- */
+/* Fonts are self-hosted via @fontsource (imported in layout.tsx): no build-time download, works offline and in Docker. */
+:root {
+  --font-sans: "Outfit Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-hand: "Reenie Beanie", "Bradley Hand", cursive;
+  --font-geist-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+@layer base {
+  h1, h2, h3 { letter-spacing: -0.025em; }
+  ::selection { background: color-mix(in oklch, var(--coral) 55%, transparent); }
+}
+
+/* Paper-like grain over the whole UI (pointer-events: none, purely decorative). */
+.fbn-grain {
+  position: fixed; inset: 0; z-index: 50; pointer-events: none;
+  opacity: var(--grain-opacity); mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Soft blurred background blobs that drift slowly. */
+.fbn-blob { position: absolute; border-radius: 9999px; filter: blur(80px); opacity: var(--blob-opacity); pointer-events: none; animation: fbn-float 6s ease-in-out infinite; }
+@keyframes fbn-float { 0%, 100% { transform: translateY(-10px); } 50% { transform: translateY(10px); } }
+
+/* Reveal on scroll (class toggled by components/reveal.tsx). */
+.fbn-reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.8s ease, transform 0.8s ease; }
+.fbn-reveal.is-visible { opacity: 1; transform: none; }
+@keyframes fbn-pulse { 0%, 100% { box-shadow: 0 0 0 0 color-mix(in oklch, var(--coral) 55%, transparent); } 50% { box-shadow: 0 0 0 18px transparent; } }
+.fbn-pulse { animation: fbn-pulse 3s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .fbn-blob, .fbn-pulse { animation: none; }
+  .fbn-reveal { opacity: 1; transform: none; transition: none; }
+}
+
+/* Categorical chart slots (validated reference palette, light/dark selected separately). */
+:root {
+  /* validated (dataviz validate_palette.js, light on #ffffff): coral, blue, amber, violet */
+  --series-1: #d65f55;
+  --series-2: #2079c7;
+  --series-3: #b7860f;
+  --series-4: #9a6cc9;
+  --chart-grid: #ece8e2;
+  --chart-text: #78716c;
+}
+.dark {
+  /* validated against the dark card surface #25211f */
+  --series-1: #ee7468;
+  --series-2: #3a92dc;
+  --series-3: #c4961a;
+  --series-4: #a97ddc;
+  --chart-grid: #3a3431;
+  --chart-text: #a8a29e;
+}
+
+/* Booking calendar availability colours (classes set via FullCalendar's dayCellClass) */
+.fbn-cal { --fc-classic-background: transparent; --fc-classic-border: var(--border); --fc-classic-button: var(--primary); --fc-classic-button-border: var(--primary); --fc-classic-button-foreground: var(--primary-foreground); font-size: 0.85rem; }
+.fbn-cal .avail-GREEN { background: color-mix(in oklch, #16a34a 22%, transparent); cursor: pointer; }
+.fbn-cal .avail-YELLOW { background: color-mix(in oklch, #eab308 30%, transparent); cursor: pointer; }
+.fbn-cal .avail-RED { background: color-mix(in oklch, #dc2626 24%, transparent); cursor: pointer; }
+.fbn-cal .avail-GREY { background: color-mix(in oklch, #737373 18%, transparent); opacity: 0.7; cursor: not-allowed; }
+.fbn-cal .is-selected { outline: 2px solid var(--brand-ink); outline-offset: -2px; }

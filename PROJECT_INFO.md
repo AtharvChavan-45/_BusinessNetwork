@@ -108,7 +108,7 @@ This file explains the project in simple English, so you can describe it in a jo
 |---|---|
 | **PostgreSQL** | Main database: users, bookings, ledger and everything else. |
 | **Redis** | Rate limiting, such as limiting login attempts per minute. |
-| **MinIO** | File storage for documents and invoices (S3-compatible). |
+| **MinIO** / **Supabase Storage** | File storage for documents and invoices: MinIO on the Mac, Supabase Storage when deployed online. |
 | **AES-256-GCM encryption** (`DATA_ENCRYPTION_KEY`) | Encrypts sensitive fields such as bank account numbers in the database. |
 
 ### Blockchain
@@ -145,7 +145,8 @@ More detail: [MONITORING_LINKS.md](MONITORING_LINKS.md).
 | `DATA_ENCRYPTION_KEY` | AES key that encrypts sensitive database fields. | Generate it: `openssl rand -base64 32` |
 | `DB_USERNAME`, `DB_PASSWORD` (+ `DB_URL`) | PostgreSQL login. | Your database (local or Neon / Supabase) |
 | `REDIS_PASSWORD` (+ `REDIS_HOST`, `REDIS_PORT`) | Redis login. | Local Redis or Upstash |
-| `MINIO_ACCESS_KEY`, `MINIO_SECRET_KEY` (+ `MINIO_ENDPOINT`, `MINIO_BUCKET`) | File storage login. | Local MinIO, or Cloudflare R2 API token |
+| `MINIO_ACCESS_KEY`, `MINIO_SECRET_KEY` (+ `MINIO_ENDPOINT`, `MINIO_BUCKET`) | File storage login when running locally with MinIO. | Local MinIO (dev defaults in `docker-compose.dev.yml`) |
+| `SUPABASE_URL`, `SUPABASE_SERVICE_KEY` (+ `STORAGE_PROVIDER=supabase`, `STORAGE_BUCKET`) | File storage online (free, no card). The service key is **server-only**. | Supabase → Project Settings → API Keys |
 | `RAZORPAY_KEY_ID`, `RAZORPAY_KEY_SECRET`, `RAZORPAY_WEBHOOK_SECRET` | Online payments. | Razorpay dashboard (test mode first) |
 | `SMTP_HOST`, `SMTP_USERNAME`, `SMTP_PASSWORD` | Sending emails (password reset, notifications). | Any SMTP provider (optional) |
 | `SMS_WEBHOOK_URL` | Sending SMS through a provider's webhook. | SMS provider (optional) |

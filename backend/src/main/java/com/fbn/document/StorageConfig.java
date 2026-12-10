@@ -21,6 +21,10 @@ public class StorageConfig {
     @Bean
     public StorageProvider storageProvider(FbnProperties props) {
         var s = props.storage();
+        if ("supabase".equalsIgnoreCase(s.provider())) {
+            log.info("Document storage: Supabase Storage at {} bucket {}", s.supabaseUrl(), s.bucket());
+            return new SupabaseStorage(s.supabaseUrl(), s.supabaseServiceKey(), s.bucket());
+        }
         if ("minio".equalsIgnoreCase(s.provider())) {
             MinioClient client = MinioClient.builder().endpoint(s.minioEndpoint()).credentials(s.minioAccessKey(), s.minioSecretKey()).build();
             log.info("Document storage: MinIO at {} bucket {}", s.minioEndpoint(), s.bucket());

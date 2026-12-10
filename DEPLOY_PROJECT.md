@@ -1,6 +1,8 @@
 # Deploy Friends Business Network online (free platforms)
 
-This guide puts the project on the internet using **free tiers**, step by step. No server administration is needed.
+This guide puts the project on the internet using **free tiers only**, step by step. It is written for a student budget of **₹0**: every service below has a free plan that needs **no credit card**, and nothing here costs money. Where a provider *might* still ask for a card, the step says so and tells you what to do.
+
+No server administration is needed.
 
 | Part | Runs locally on | Free platform used online | Why this one |
 |---|---|---|---|
@@ -8,19 +10,24 @@ This guide puts the project on the internet using **free tiers**, step by step. 
 | Backend API (Spring Boot) | `backend/`, port 8080 | **Render** (Free web service, Docker) | Runs our existing `backend/Dockerfile` |
 | Database (PostgreSQL) | Homebrew / Docker | **Neon** (Free) | Serverless Postgres, no credit card |
 | Redis (rate limiting) | Docker | **Upstash Redis** (Free) | Serverless Redis with TLS |
-| File storage (MinIO) | Docker | **Cloudflare R2** (Free) | S3-compatible, works with our MinIO client |
-| Blockchain (Fabric) | optional | **Keep disabled** (or Oracle Cloud Always Free VM) | No free managed Fabric exists |
-| Monitoring | Prometheus + Grafana | Render logs/metrics + optional Grafana Cloud Free | See step 9 |
+| File storage (MinIO) | Docker | **Supabase Storage** (Free) | No credit card; the backend has a built-in `supabase` storage mode |
+| Blockchain (Fabric) | optional | **Keep disabled** | No free managed Fabric exists |
+| Monitoring | Prometheus + Grafana | Render logs/metrics (free, built in) | See step 9 |
 | Mobile app | Expo | **Expo EAS** (Free plan) | Builds an Android APK in the cloud |
 
 > **Free-tier limits change often.** The numbers below were checked in December 2026 from the providers' own pages. Check each pricing page before relying on them.
 > - **Render Free:** spins down after **15 minutes without traffic**, and the next request takes about **1 minute** to wake it. 750 free instance hours per month per workspace.
 > - **Neon Free:** 1 GB storage per project, 100 CU-hours per month. Scales to zero after 5 minutes idle.
 > - **Upstash Free:** 500K commands per month, about 256 MB.
-> - **Cloudflare R2 Free:** 10 GB storage per month, free egress.
-> - **Vercel Hobby:** for personal / non-commercial projects. A real business should use a paid plan.
+> - **Supabase Free:** 1 GB file storage, 5 GB egress, 2 active projects. **A free project is paused after 7 days without activity**; restore it with one click in the Supabase dashboard (your files are kept).
+> - **Vercel Hobby:** free for personal / non-commercial projects, which is what a student portfolio is.
 >
-> Free tiers are fine for a **portfolio demo**. For the real company, with real money and real customer data, use paid plans with backups.
+> **How to make sure you never pay:**
+> - Never click **Upgrade**, **Pro** or **Add payment method** on any of these sites. The free plans work without them.
+> - Free plans here **stop or pause** when a limit is reached; they don't charge you automatically (as of December 2026).
+> - Keep `PAYMENT_GATEWAY=sandbox`: payments are simulated, no real money moves.
+>
+> Free tiers are fine for a **portfolio demo**. A real company with real customer data would later need paid plans and backups. That is not needed for your project.
 
 ---
 
@@ -45,7 +52,8 @@ This guide puts the project on the internet using **free tiers**, step by step. 
    openssl rand -base64 32   # → DATA_ENCRYPTION_KEY (must stay the same forever, or encrypted data can't be read)
    ```
 
-3. Create free accounts on **Neon**, **Upstash**, **Cloudflare**, **Render**, **Vercel** (and **Expo** for mobile). Signing in with GitHub is easiest.
+3. Create free accounts on **Neon**, **Upstash**, **Supabase**, **Render**, **Vercel** (and **Expo** for mobile). Signing in with GitHub is easiest, and none of them needs a card for the free plan.
+4. **Student tip:** the free **GitHub Student Developer Pack** (education.github.com/pack, verify with your college ID or college email) gives extra free tools and credits. It's not required for this guide.
 
 ---
 
@@ -76,19 +84,37 @@ You don't need to create tables. **Flyway creates them automatically** (`V1` …
 
 ---
 
-## Step 3: File storage on Cloudflare R2 (replaces MinIO)
+## Step 3: File storage on Supabase Storage (replaces MinIO, no card)
 
-1. In Cloudflare, go to **R2** → **Create bucket** and name it `fbn-documents`. Keep it **private**: documents must not be public.
-2. Go to **R2** → **Manage API tokens** → **Create API token**. Choose permission **Object Read & Write**, limited to that bucket.
-3. Note:
-   - `MINIO_ENDPOINT`: `https://<ACCOUNT_ID>.r2.cloudflarestorage.com`
-   - `MINIO_ACCESS_KEY`: the Access Key ID
-   - `MINIO_SECRET_KEY`: the Secret Access Key
-   - `MINIO_BUCKET`: `fbn-documents`
+Uploaded documents and invoices need a safe place, because Render's free disk is wiped on every restart.
 
-The backend talks to MinIO through the standard S3 API, and R2 speaks the same API. If R2 gives an error, use Backblaze B2 or Supabase Storage, which are also S3-compatible and have free tiers.
+1. Go to **supabase.com** → **Start your project** → sign in with GitHub. **No card is asked for the Free plan.**
+2. Click **New project**:
+   - **Name:** `fbn-storage`
+   - **Database password:** click **Generate** (you won't use this database; we use Neon. Just save it.)
+   - **Region:** **Southeast Asia (Singapore)**
+   - Plan: **Free** → **Create new project** (takes about 1–2 minutes)
+3. Create the bucket: left menu **Storage** → **New bucket**
+   - **Name:** `fbn-documents`
+   - **Public bucket:** leave **OFF** (documents must stay private)
+   - **Create**
+4. Get the two values the backend needs: left menu **Project Settings** (gear icon)
+   - **Data API** (or **API**) → copy the **Project URL**, e.g. `https://abcdefghijkl.supabase.co`
+   - **API Keys** → copy the **secret** key (starts with `sb_secret_…`). On older screens it's called **service_role** (under "Legacy API keys", a long `eyJ…` value). Either one works.
+5. You will paste them on Render in Step 4:
 
-> Service **photos** are external `https://` links (Wikimedia Commons), so they don't use R2 at all.
+   | Render variable | Value |
+   |---|---|
+   | `STORAGE_PROVIDER` | `supabase` |
+   | `SUPABASE_URL` | the Project URL (with `https://`, no `/` at the end) |
+   | `SUPABASE_SERVICE_KEY` | the **secret** / **service_role** key |
+   | `STORAGE_BUCKET` | `fbn-documents` |
+
+> ⚠️ The **secret / service_role key** gives full access to your Supabase project. Put it **only on Render**, never in Vercel, never in the website or mobile app, and never in GitHub. (The "publishable" / "anon" key is not needed at all.)
+>
+> **Paused project?** If nobody uses the app for 7 days, Supabase pauses the free project and document uploads/downloads stop working. Open the Supabase dashboard → your project → **Restore project**. Files are not deleted.
+
+> Service **photos** are external `https://` links (Wikimedia Commons), so they don't use Supabase Storage at all.
 
 ---
 
@@ -114,8 +140,9 @@ The backend talks to MinIO through the standard S3 API, and R2 speaks the same A
    | `SPRING_DATA_REDIS_SSL_ENABLED` | `true` |
    | `JWT_SECRET` | from step 0 |
    | `DATA_ENCRYPTION_KEY` | from step 0 |
-   | `STORAGE_PROVIDER` | `minio` |
-   | `MINIO_ENDPOINT` / `MINIO_ACCESS_KEY` / `MINIO_SECRET_KEY` / `MINIO_BUCKET` | from R2 |
+   | `STORAGE_PROVIDER` | `supabase` |
+   | `SUPABASE_URL` / `SUPABASE_SERVICE_KEY` | from Supabase (step 3) |
+   | `STORAGE_BUCKET` | `fbn-documents` |
    | `FRONTEND_URL` | `https://<your-app>.vercel.app` (fill in after step 5) |
    | `CORS_ALLOWED_ORIGINS` | `https://<your-app>.vercel.app` |
    | `PAYMENT_GATEWAY` | `sandbox` (switch to `razorpay` only with real keys) |
@@ -137,8 +164,9 @@ The backend talks to MinIO through the standard S3 API, and R2 speaks the same A
 
 **Free plan things to know:**
 - After 15 minutes with no visitors the backend **sleeps**. The first visit then takes about a minute.
-- While it sleeps, **scheduled jobs don't run**: automatic monthly closing on the 1st, and daily reminders. Run monthly closing by hand (*Monthly closing* page), or use a paid instance for the real company.
-- The disk is temporary. That is why files go to R2 (step 3), not to local storage.
+- While it sleeps, **scheduled jobs don't run**: automatic monthly closing on the 1st, and daily reminders. Run monthly closing by hand from the *Monthly closing* page when you need it.
+- The disk is temporary. That is why files go to Supabase Storage (step 3), not to local storage.
+- **Card prompt:** Render's free web services are advertised as needing no card, but Render sometimes asks new accounts to verify a card as an anti-fraud check. If that happens and you don't want to add one, stop there and ask for an alternative. Don't upgrade to a paid instance.
 
 ---
 
@@ -173,7 +201,7 @@ The backend talks to MinIO through the standard S3 API, and R2 speaks the same A
 3. Create a webhook in Razorpay:
    - URL: `https://<backend>.onrender.com/api/payments/webhook/razorpay`
    - Copy its secret into `RAZORPAY_WEBHOOK_SECRET`.
-4. Live (real-money) mode needs Razorpay KYC for the business. Do this only for the real company.
+4. Stay in **Test mode**. It is free and no real money moves. Live mode is only for a real registered business and is not needed for this project.
 
 ---
 
@@ -190,14 +218,7 @@ Use any SMTP service with a free tier, such as Brevo, or Gmail with an App Passw
 
 - **Recommended: keep `BLOCKCHAIN_MODE=disabled`.** The app still keeps a **hash-chained audit log in PostgreSQL**, so tampering is still detectable. Fabric only adds an external copy of the hashes.
 - No free managed Hyperledger Fabric service exists. Fabric needs several long-running containers (peers, orderer, CA), which free web hosts can't run.
-- If you want to show Fabric:
-  1. Create an **Oracle Cloud "Always Free"** Ampere (ARM) VM. Check Oracle's current Always Free limits first.
-  2. Install Docker on it and follow `blockchain/README.md` to start the test network and deploy the chaincode.
-  3. Copy the peer TLS certificate, user certificate and key to the backend host.
-  4. Set `BLOCKCHAIN_MODE=fabric` and the `FABRIC_*` variables.
-  5. Open only the peer port, and only to the backend's IP.
-
-  This is advanced. Do it only after everything else works.
+- Running Fabric online would need a virtual machine. Free VM offers (for example Oracle Cloud "Always Free") ask for a **credit card** at sign-up, so this guide skips it. To show Fabric in an interview, run it **on your Mac** with `blockchain/README.md` and explain that production would anchor hashes the same way.
 - Whatever you choose: **never put personal data, passwords, bank details or documents on the blockchain.** The code sends only hashes.
 
 ---
@@ -206,10 +227,10 @@ Use any SMTP service with a free tier, such as Brevo, or Gmail with an App Passw
 
 | Need | Free option |
 |---|---|
-| Is the API up? | Render's health check (step 4) restarts it if `/actuator/health` fails. Add a free uptime monitor (for example UptimeRobot) on `/actuator/health`. Note: pinging every few minutes keeps a free Render service awake and uses your 750 hours. |
+| Is the API up? | Render's health check (step 4) restarts it if `/actuator/health` fails. No extra tool needed. (Avoid "keep-awake" pinging services: they use up Render's free hours.) |
 | Logs | Render dashboard → **Logs** |
 | CPU / memory | Render dashboard → **Metrics** |
-| Prometheus + Grafana dashboards | Run them locally (see [MONITORING_LINKS.md](MONITORING_LINKS.md)), or use **Grafana Cloud Free**. If you want Grafana Cloud to scrape `/actuator/prometheus`, protect that endpoint first (for example with a separate management port or basic auth). Don't leave it public. |
+| Prometheus + Grafana dashboards | Run them **on your Mac** (full mode in [START_STOP.md](START_STOP.md)). That's free and is enough to demonstrate monitoring. The online backend keeps `/actuator/prometheus` hidden. |
 
 ---
 
@@ -234,7 +255,7 @@ echo 'EXPO_PUBLIC_SHOW_DEMO_LOGINS=true' >> .env      # false for real use
 eas build:configure
 eas build -p android --profile preview               # produces an installable .apk link
 ```
-Install the APK on an Android phone from the link EAS gives you. Publishing to Google Play needs a one-time developer fee, so it is not free.
+Install the APK on an Android phone from the link EAS gives you. That's free. (Publishing on the Google Play Store costs a one-time fee, so skip it; sharing the APK link is enough for a portfolio.)
 
 ---
 
@@ -258,11 +279,12 @@ Install the APK on an Android phone from the link EAS gives you. Publishing to G
 | Backend crashes: "JWT secret" / "encryption key" | `JWT_SECRET` (32+ bytes) or `DATA_ENCRYPTION_KEY` (exactly 32 bytes, base64) is missing or wrong. |
 | `Connection refused` to database | `DB_URL` must start with `jdbc:postgresql://` and end with `?sslmode=require`. |
 | Redis errors | Set `SPRING_DATA_REDIS_SSL_ENABLED=true` and check host / password. |
-| Document upload fails | Check the R2 bucket name, endpoint and API token permissions. |
-| Out of memory on Render Free (512 MB) | Set `JAVA_TOOL_OPTIONS=-XX:MaxRAMPercentage=70 -XX:+ExitOnOutOfMemoryError`, or upgrade the instance. |
+| Document upload fails | Check that `STORAGE_PROVIDER=supabase`, `SUPABASE_URL` (https, no trailing `/`), `SUPABASE_SERVICE_KEY` is the **secret/service_role** key (not the publishable/anon one), the bucket `fbn-documents` exists, and the Supabase project is not **paused**. |
+| Out of memory on Render Free (512 MB) | Set `JAVA_TOOL_OPTIONS=-XX:MaxRAMPercentage=70 -XX:+ExitOnOutOfMemoryError` on Render. Don't upgrade. |
 
 Sources for free-tier facts (checked December 2026):
 - [Render free](https://render.com/docs/free)
 - [Neon plans](https://neon.com/docs/introduction/free-plan)
 - [Upstash Redis pricing](https://upstash.com/docs/redis/overall/pricing)
-- [Cloudflare R2 pricing](https://developers.cloudflare.com/r2/pricing/)
+- [Supabase pricing](https://supabase.com/pricing)
+- [Supabase Storage docs](https://supabase.com/docs/guides/storage)

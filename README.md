@@ -33,7 +33,7 @@ warm stone (dark). It uses the Outfit and Reenie Beanie fonts, self-hosted. Web 
 |---|---|
 | [START_STOP.md](START_STOP.md) | Step-by-step commands to start and stop everything (light mode ~1 GB, or full mode with monitoring) |
 | [PROJECT_INFO.md](PROJECT_INFO.md) | Plain-English project explanation, tech stack by function, secret names (no values) |
-| [DEPLOY_PROJECT.md](DEPLOY_PROJECT.md) | Step-by-step free deployment: Vercel, Render, Neon, Upstash, Cloudflare R2, Expo EAS |
+| [DEPLOY_PROJECT.md](DEPLOY_PROJECT.md) | Step-by-step free deployment: Vercel, Render, Neon, Upstash, Supabase Storage, Expo EAS (all free, no card) |
 | [MANUAL_TEST_CASES.md](MANUAL_TEST_CASES.md) | Hand-run test cases for every module |
 | [MONITORING_LINKS.md](MONITORING_LINKS.md) | Every local URL (app, Swagger, actuator, Prometheus, Grafana, MinIO, Jenkins…) and why each DevOps tool is used |
 

@@ -104,7 +104,7 @@ Useful Prometheus queries (paste them into http://localhost:9090/graph):
 | **Spring Boot Actuator** | You need a standard way to ask the app "are you healthy?" and "how busy are you?" | `/actuator/health`, `/actuator/prometheus` |
 | **Prometheus** | Stores numbers over time (requests, errors, latency, memory) and raises alerts when something is wrong. | `infra/prometheus/prometheus*.yml`, `alerts.yml` (API down, high error rate, high heap memory) |
 | **Grafana** | Raw metrics are hard to read. Grafana turns them into dashboards anyone can understand. | Auto-provisioned datasource + "FBN Backend" dashboard in `infra/grafana/` |
-| **MinIO** | Files should not be stored inside the database or on one server's disk. MinIO is S3-compatible object storage you can self-host. In the cloud, Cloudflare R2 / AWS S3 take its place. | Documents and invoices |
+| **MinIO** | Files should not be stored inside the database or on one server's disk. MinIO is S3-compatible object storage you can self-host. Online, Supabase Storage takes its place (free, `STORAGE_PROVIDER=supabase`). | Documents and invoices |
 | **Flyway** | Database changes must be versioned and repeatable on every machine. | `backend/src/main/resources/db/migration/V1…V9` |
 | **Testcontainers** | Tests against a fake database miss real bugs. It starts a real PostgreSQL in Docker for the tests. | Backend integration tests |
 | **Playwright** | Checks the website the way a user does: clicking, typing, booking. | `web/e2e/` |

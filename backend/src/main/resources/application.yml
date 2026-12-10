@@ -106,12 +106,15 @@ fbn:
     auth-per-minute: ${RATE_LIMIT_AUTH_PER_MINUTE:20}
     api-per-minute: ${RATE_LIMIT_API_PER_MINUTE:600}
   storage:
-    provider: ${STORAGE_PROVIDER:local}          # local | minio
+    provider: ${STORAGE_PROVIDER:local}          # local | minio | supabase
     local-dir: ${STORAGE_LOCAL_DIR:./data/uploads}
     minio-endpoint: ${MINIO_ENDPOINT:http://localhost:9000}
     minio-access-key: ${MINIO_ACCESS_KEY:}
     minio-secret-key: ${MINIO_SECRET_KEY:}
-    bucket: ${MINIO_BUCKET:fbn-documents}
+    bucket: ${STORAGE_BUCKET:${MINIO_BUCKET:fbn-documents}}
+    # Supabase Storage (free hosted option): project URL + secret/service_role key. Server-side only, never in the web app.
+    supabase-url: ${SUPABASE_URL:}
+    supabase-service-key: ${SUPABASE_SERVICE_KEY:}
   payments:
     gateway: ${PAYMENT_GATEWAY:sandbox}            # sandbox | razorpay
     razorpay-key-id: ${RAZORPAY_KEY_ID:}

@@ -27,7 +27,7 @@ public record FbnProperties(
                            int maxFailedLogins, int lockoutMinutes, boolean requireEmailActivation) {}
     public record RateLimit(int authPerMinute, int apiPerMinute) {}
     public record Storage(String provider, String localDir, String minioEndpoint, String minioAccessKey,
-                          String minioSecretKey, String bucket) {}
+                          String minioSecretKey, String bucket, String supabaseUrl, String supabaseServiceKey) {}
     public record Payments(String gateway, String razorpayKeyId, String razorpayKeySecret, String razorpayWebhookSecret) {}
     public record Notifications(boolean emailEnabled, String emailFrom, boolean smsEnabled, String smsWebhookUrl) {}
     public record Blockchain(String mode, String networkName, String channel, String chaincode, String mspId,

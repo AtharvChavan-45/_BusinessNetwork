@@ -1,0 +1,352 @@
+{
+ "services": {
+  "Tractor full-day hire (Demo)": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Mahindra_Tractor%2C_India.jpg/960px-Mahindra_Tractor%2C_India.jpg",
+    "alt": "Mahindra Tractor, India",
+    "credit": "Clément Bardot · CC BY-SA 4.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mahindra_Tractor,_India.jpg"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Mahindra_415_Di_XP_Plus_Tractor.jpg/960px-Mahindra_415_Di_XP_Plus_Tractor.jpg",
+    "alt": "Mahindra 415 Di XP Plus Tractor",
+    "credit": "Ganesh Mohan T · CC BY-SA 4.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mahindra_415_Di_XP_Plus_Tractor.jpg"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Agriculture_in_India_tractor_farming_Punjab_preparing_field_for_a_wheat_crop_without_burning_previous_crop_stalk.jpg/960px-Agriculture_in_India_tractor_farming_Punjab_preparing_field_for_a_wheat_crop_without_burning_previous_crop_stalk.jpg",
+    "alt": "Agriculture in India tractor farming Punjab preparing field for a wheat crop without burning previous crop stalk",
+    "credit": "CIAT · CC BY-SA 2.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agriculture_in_India_tractor_farming_Punjab_preparing_field_for_a_wheat_crop_without_burning_previous_crop_stalk.jpg"
+   }
+  ],
+  "Tractor ploughing with rotavator (Demo)": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Tractor_ploughing_field_2.jpg/960px-Tractor_ploughing_field_2.jpg",
+    "alt": "Tractor ploughing field 2",
+    "credit": "abhiriksh · CC BY-SA 3.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tractor_ploughing_field_2.jpg"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/TractorWithMountedRototiller.JPG/960px-TractorWithMountedRototiller.JPG",
+    "alt": "TractorWithMountedRototiller",
+    "credit": "KVDP · Public domain · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:TractorWithMountedRototiller.JPG"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Tractor_ploughing_field_3.jpg/960px-Tractor_ploughing_field_3.jpg",
+    "alt": "Tractor ploughing field 3",
+    "credit": "abhiriksh · CC BY-SA 3.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tractor_ploughing_field_3.jpg"
+   }
+  ],
+  "Tractor-trolley transport (Demo)": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Mahindra_Arjun_605_DI_tractor_with_trailer.JPG/960px-Mahindra_Arjun_605_DI_tractor_with_trailer.JPG",
+    "alt": "Mahindra Arjun 605 DI tractor with trailer",
+    "credit": "SnapMeUp · CC BY-SA 4.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mahindra_Arjun_605_DI_tractor_with_trailer.JPG"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Mahindra_Arjun_tractor_with_trailer.JPG/960px-Mahindra_Arjun_tractor_with_trailer.JPG",
+    "alt": "Mahindra Arjun tractor with trailer",
+    "credit": "SnapMeUp · CC BY-SA 4.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mahindra_Arjun_tractor_with_trailer.JPG"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Baramati%2C_Maharashtra%2C_India._20_agriculture_equipment.jpg/960px-Baramati%2C_Maharashtra%2C_India._20_agriculture_equipment.jpg",
+    "alt": "Baramati, Maharashtra, India. 20 agriculture equipment",
+    "credit": "Fredericknoronha · CC BY-SA 4.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baramati,_Maharashtra,_India._20_agriculture_equipment.jpg"
+   }
+  ],
+  "Generator full day (Demo)": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Kirloskar_-_Silent_Diesel_Generator_Set_-_Mathura.jpg/960px-Kirloskar_-_Silent_Diesel_Generator_Set_-_Mathura.jpg",
+    "alt": "Kirloskar - Silent Diesel Generator Set - Mathura",
+    "credit": "Rashmi Saletify · CC BY-SA 4.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kirloskar_-_Silent_Diesel_Generator_Set_-_Mathura.jpg"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Generator_sets_-_KOEL.jpg",
+    "alt": "Generator sets - KOEL",
+    "credit": "Rashmi Saletify · CC BY-SA 4.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Generator_sets_-_KOEL.jpg"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Cummins_Generator.jpg/960px-Cummins_Generator.jpg",
+    "alt": "Cummins Generator",
+    "credit": "Mbrickn · CC BY 4.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cummins_Generator.jpg"
+   }
+  ],
+  "Generator half day (Demo)": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Cummins_Generator.jpg/960px-Cummins_Generator.jpg",
+    "alt": "Cummins Generator",
+    "credit": "Mbrickn · CC BY 4.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cummins_Generator.jpg"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Kirloskar_-_Silent_Diesel_Generator_Set_-_Mathura.jpg/960px-Kirloskar_-_Silent_Diesel_Generator_Set_-_Mathura.jpg",
+    "alt": "Kirloskar - Silent Diesel Generator Set - Mathura",
+    "credit": "Rashmi Saletify · CC BY-SA 4.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kirloskar_-_Silent_Diesel_Generator_Set_-_Mathura.jpg"
+   }
+  ],
+  "Generator hourly (Demo)": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Portable_electrical_generator_angle.jpg/960px-Portable_electrical_generator_angle.jpg",
+    "alt": "Portable electrical generator angle",
+    "credit": "Unknown author · CC BY-SA 3.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portable_electrical_generator_angle.jpg"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/2023-01-03_Portable_electrical_generators.jpg/960px-2023-01-03_Portable_electrical_generators.jpg",
+    "alt": "2023-01-03 Portable electrical generators",
+    "credit": "Maksym Kozlenko · CC BY-SA 4.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023-01-03_Portable_electrical_generators.jpg"
+   }
+  ],
+  "Catering event package, 100 guests (Demo)": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Indian_buffet_-_Cambridge%2C_MA.jpg/960px-Indian_buffet_-_Cambridge%2C_MA.jpg",
+    "alt": "Indian buffet - Cambridge, MA",
+    "credit": "Daderot · CC0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_buffet_-_Cambridge,_MA.jpg"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Maharashtrian_Mejwani.jpg/960px-Maharashtrian_Mejwani.jpg",
+    "alt": "Maharashtrian Mejwani",
+    "credit": "Sharvarism · CC BY-SA 4.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maharashtrian_Mejwani.jpg"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Homemade_Maharashtrian_Thali.jpg/960px-Homemade_Maharashtrian_Thali.jpg",
+    "alt": "Homemade Maharashtrian Thali",
+    "credit": "Sharvarism · CC BY-SA 4.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Homemade_Maharashtrian_Thali.jpg"
+   }
+  ],
+  "Catering per plate (Demo)": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Maharashtrian_Thali_2.JPG/960px-Maharashtrian_Thali_2.JPG",
+    "alt": "Maharashtrian Thali 2",
+    "credit": "Advaitj11 · CC BY-SA 4.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maharashtrian_Thali_2.JPG"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Maharashtrian_Thali_1.jpg",
+    "alt": "Maharashtrian Thali 1",
+    "credit": "Advaitj11 · CC BY-SA 4.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maharashtrian_Thali_1.jpg"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Maharashtrian_Thali.jpg/960px-Maharashtrian_Thali.jpg",
+    "alt": "Maharashtrian Thali",
+    "credit": "Fatfoodie · CC BY-SA 4.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maharashtrian_Thali.jpg"
+   }
+  ],
+  "Snacks counter, half day (Demo)": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Vada_Paav.jpg/960px-Vada_Paav.jpg",
+    "alt": "Vada Paav",
+    "credit": "Yakshitha · CC BY-SA 4.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vada_Paav.jpg"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Indian_BatataVada.JPG/960px-Indian_BatataVada.JPG",
+    "alt": "Indian BatataVada",
+    "credit": "Arthrajsinh Solanki · CC BY-SA 4.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_BatataVada.JPG"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Kanda_Bhaji.JPG/960px-Kanda_Bhaji.JPG",
+    "alt": "Kanda Bhaji",
+    "credit": "Adityakerkar · CC BY-SA 4.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kanda_Bhaji.JPG"
+   }
+  ],
+  "Water tanker full day (Demo)": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Darjeeling_India_truck_delivering_water_May_2009.jpg/960px-Darjeeling_India_truck_delivering_water_May_2009.jpg",
+    "alt": "Darjeeling India truck delivering water May 2009",
+    "credit": "shankar s. · CC BY 2.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Darjeeling_India_truck_delivering_water_May_2009.jpg"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Water_tanker_refilling_in_Bengaluru.jpg/960px-Water_tanker_refilling_in_Bengaluru.jpg",
+    "alt": "Water tanker refilling in Bengaluru",
+    "credit": "Saiphani02 · CC BY-SA 4.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Water_tanker_refilling_in_Bengaluru.jpg"
+   }
+  ],
+  "Water tanker trip 5000 L (Demo)": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Water_tanker_truck_Bethlehem_2022.jpg/960px-Water_tanker_truck_Bethlehem_2022.jpg",
+    "alt": "Water tanker truck Bethlehem 2022",
+    "credit": "MENA Water Review · CC BY 4.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Water_tanker_truck_Bethlehem_2022.jpg"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Water_tanker_refilling_in_Bengaluru.jpg/960px-Water_tanker_refilling_in_Bengaluru.jpg",
+    "alt": "Water tanker refilling in Bengaluru",
+    "credit": "Saiphani02 · CC BY-SA 4.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Water_tanker_refilling_in_Bengaluru.jpg"
+   }
+  ],
+  "Chair rental (Demo)": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Outdoor_Wedding_Chairs_2816px.jpg/960px-Outdoor_Wedding_Chairs_2816px.jpg",
+    "alt": "Outdoor Wedding Chairs 2816px",
+    "credit": "Original photo by and (c)2007 NaJina McEnany. Photo prepared by User:Ram-Man. Us · CC BY-SA 2.5 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Outdoor_Wedding_Chairs_2816px.jpg"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Chairs-5314.jpg/960px-Chairs-5314.jpg",
+    "alt": "Chairs-5314",
+    "credit": "Loadmaster (David R. Tribble) This image was made by Loadmaster (David R. · CC BY-SA 3.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chairs-5314.jpg"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/DZ6_0468_Spacious_elegantly_lit_banquet_hall_set_up_with_rows_of_white-covered_chairs_facing_a_stage_ready_for_a_large_conference_or_formal_event.jpg/960px-DZ6_0468_Spacious_elegantly_lit_banquet_hall_set_up_with_rows_of_white-covered_chairs_facing_a_stage_ready_for_a_large_conference_or_formal_event.jpg",
+    "alt": "DZ6 0468 Spacious elegantly lit banquet hall set up with rows of white-covered chairs facing a stage ready for a large conference or formal event",
+    "credit": "PattayaPatrol · CC BY-SA 4.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DZ6_0468_Spacious_elegantly_lit_banquet_hall_set_up_with_rows_of_white-covered_chairs_facing_a_stage_ready_for_a_large_conference_or_formal_event.jpg"
+   }
+  ],
+  "Custom stage decoration (Demo)": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Wedding_Stage.jpg/960px-Wedding_Stage.jpg",
+    "alt": "Wedding Stage",
+    "credit": "Kasyap · CC BY-SA 4.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wedding_Stage.jpg"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Wedding_stage_decoration.jpg",
+    "alt": "Wedding stage decoration",
+    "credit": "AmanAgrahari01 · CC BY-SA 4.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wedding_stage_decoration.jpg"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Wedding_reception_stage%2C_decorations%2C_Kochi.jpg/960px-Wedding_reception_stage%2C_decorations%2C_Kochi.jpg",
+    "alt": "Wedding reception stage, decorations, Kochi",
+    "credit": "Vis M · CC BY-SA 4.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wedding_reception_stage,_decorations,_Kochi.jpg"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Flower_decoration_for_Indian_wedding.jpg/960px-Flower_decoration_for_Indian_wedding.jpg",
+    "alt": "Flower decoration for Indian wedding",
+    "credit": "Pavan santhosh.s · CC BY-SA 3.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flower_decoration_for_Indian_wedding.jpg"
+   }
+  ],
+  "Small tent, half day (Demo)": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Century_Tent_with_Dance_Floor_and_Stage.JPG/960px-Century_Tent_with_Dance_Floor_and_Stage.JPG",
+    "alt": "Century Tent with Dance Floor and Stage",
+    "credit": "Don Williams · CC BY 3.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Century_Tent_with_Dance_Floor_and_Stage.JPG"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Marquee_tents_for_events.jpg/960px-Marquee_tents_for_events.jpg",
+    "alt": "Marquee tents for events",
+    "credit": "Barbieri.wiki · CC BY-SA 3.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marquee_tents_for_events.jpg"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Event_marquee_Capel_Manor_College_Gardens_Enfield_London_England_01.jpg/960px-Event_marquee_Capel_Manor_College_Gardens_Enfield_London_England_01.jpg",
+    "alt": "Event marquee Capel Manor College Gardens Enfield London England 01",
+    "credit": "Acabashi · CC BY-SA 4.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Event_marquee_Capel_Manor_College_Gardens_Enfield_London_England_01.jpg"
+   }
+  ],
+  "Wedding tent package (Demo)": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Hindu_Wedding_Pandal%2C_India.jpeg/960px-Hindu_Wedding_Pandal%2C_India.jpeg",
+    "alt": "Hindu Wedding Pandal, India",
+    "credit": "Visdaviva · CC BY-SA 3.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hindu_Wedding_Pandal,_India.jpeg"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Shamiana.jpg/960px-Shamiana.jpg",
+    "alt": "Shamiana",
+    "credit": "Badri Seshadri from Chennai, India · CC BY 2.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shamiana.jpg"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Wedding_Decoration_in_Howrah_City.jpg/960px-Wedding_Decoration_in_Howrah_City.jpg",
+    "alt": "Wedding Decoration in Howrah City",
+    "credit": "Sumasa · CC BY-SA 4.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wedding_Decoration_in_Howrah_City.jpg"
+   }
+  ]
+ },
+ "businesses": {
+  "Green Field Tractor Services (Demo)": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Baramati%2C_Maharashtra%2C_India._20_agriculture_equipment.jpg/960px-Baramati%2C_Maharashtra%2C_India._20_agriculture_equipment.jpg",
+    "alt": "Baramati, Maharashtra, India. 20 agriculture equipment",
+    "credit": "Fredericknoronha · CC BY-SA 4.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baramati,_Maharashtra,_India._20_agriculture_equipment.jpg"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Mahindra_Tractor%2C_India.jpg/960px-Mahindra_Tractor%2C_India.jpg",
+    "alt": "Mahindra Tractor, India",
+    "credit": "Clément Bardot · CC BY-SA 4.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mahindra_Tractor,_India.jpg"
+   }
+  ],
+  "Shubh Mangal Tent & Decor (Demo)": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Hindu_Wedding_Pandal%2C_India.jpeg/960px-Hindu_Wedding_Pandal%2C_India.jpeg",
+    "alt": "Hindu Wedding Pandal, India",
+    "credit": "Visdaviva · CC BY-SA 3.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hindu_Wedding_Pandal,_India.jpeg"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Wedding_Stage.jpg/960px-Wedding_Stage.jpg",
+    "alt": "Wedding Stage",
+    "credit": "Kasyap · CC BY-SA 4.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wedding_Stage.jpg"
+   }
+  ],
+  "Sahyadri Water Tanker (Demo)": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Water_tanker_refilling_in_Bengaluru.jpg/960px-Water_tanker_refilling_in_Bengaluru.jpg",
+    "alt": "Water tanker refilling in Bengaluru",
+    "credit": "Saiphani02 · CC BY-SA 4.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Water_tanker_refilling_in_Bengaluru.jpg"
+   }
+  ],
+  "Annapurna Catering (Demo)": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Maharashtrian_Mejwani.jpg/960px-Maharashtrian_Mejwani.jpg",
+    "alt": "Maharashtrian Mejwani",
+    "credit": "Sharvarism · CC BY-SA 4.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maharashtrian_Mejwani.jpg"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Maharashtrian_Thali_2.JPG/960px-Maharashtrian_Thali_2.JPG",
+    "alt": "Maharashtrian Thali 2",
+    "credit": "Advaitj11 · CC BY-SA 4.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maharashtrian_Thali_2.JPG"
+   }
+  ],
+  "Gram Seva Generator Rentals (Demo)": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Generator_sets_-_KOEL.jpg",
+    "alt": "Generator sets - KOEL",
+    "credit": "Rashmi Saletify · CC BY-SA 4.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Generator_sets_-_KOEL.jpg"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Kirloskar_-_Silent_Diesel_Generator_Set_-_Mathura.jpg/960px-Kirloskar_-_Silent_Diesel_Generator_Set_-_Mathura.jpg",
+    "alt": "Kirloskar - Silent Diesel Generator Set - Mathura",
+    "credit": "Rashmi Saletify · CC BY-SA 4.0 · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kirloskar_-_Silent_Diesel_Generator_Set_-_Mathura.jpg"
+   }
+  ]
+ }
+}

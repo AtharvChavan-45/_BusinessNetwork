@@ -1,0 +1,19 @@
+# Local development profile (NEVER use in production)
+fbn:
+  seed-demo-data: ${SEED_DEMO_DATA:true}
+  security:
+    # Development-only secrets. Production must supply JWT_SECRET / DATA_ENCRYPTION_KEY via environment.
+    jwt-secret: ${JWT_SECRET:dev-only-jwt-secret-change-me-0123456789abcdefghijklmnopqrstuvwxyz}
+    encryption-key: ${DATA_ENCRYPTION_KEY:ZGV2LW9ubHktZW5jcnlwdGlvbi1rZXktMzJieXRlcyE=}
+  rate-limit:
+    # Relaxed for local development and end-to-end tests (many sign-ins from one IP).
+    # Production keeps the stricter default from application.yml.
+    auth-per-minute: ${RATE_LIMIT_AUTH_PER_MINUTE:200}
+logging:
+  level:
+    com.fbn: DEBUG
+management:
+  server:
+    # Actuator (health, Prometheus metrics) on its own port in development, so Prometheus running in Docker
+    # (docker-compose.dev.yml) can scrape it even when another service (e.g. Homebrew Jenkins) holds 127.0.0.1:8080.
+    port: ${MANAGEMENT_PORT:9095}

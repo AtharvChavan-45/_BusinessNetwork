@@ -1,0 +1,47 @@
+# Supporting services for LOCAL DEVELOPMENT, when the backend and web run directly on the Mac
+# (SPRING_PROFILES_ACTIVE=dev ./mvnw spring-boot:run  and  npm run dev).
+#   docker compose -f docker-compose.dev.yml up -d
+# Prometheus scrapes the dev backend's management port (9095) on the host. Credentials below are
+# development-only defaults; override them with environment variables. Never use this file in production.
+name: fbn-dev
+
+services:
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--requirepass", "${DEV_REDIS_PASSWORD:-fbn-dev-redis}"]
+    ports: ["127.0.0.1:6379:6379"]
+    restart: unless-stopped
+
+  minio:
+    build: ./infra/minio
+    image: fbn-minio:local
+    command: ["server", "/data", "--console-address", ":9001"]
+    environment:
+      MINIO_ROOT_USER: ${DEV_MINIO_ACCESS_KEY:-fbn-dev-minio}
+      MINIO_ROOT_PASSWORD: ${DEV_MINIO_SECRET_KEY:-fbn-dev-minio-secret}
+    ports: ["127.0.0.1:9000:9000", "127.0.0.1:9001:9001"]
+    volumes: [miniodata:/data]
+    restart: unless-stopped
+
+  prometheus:
+    image: prom/prometheus:latest
+    volumes:
+      - ./infra/prometheus/prometheus.dev.yml:/etc/prometheus/prometheus.yml:ro
+      - ./infra/prometheus/alerts.yml:/etc/prometheus/alerts.yml:ro
+    ports: ["127.0.0.1:9090:9090"]
+    restart: unless-stopped
+
+  grafana:
+    image: grafana/grafana:latest
+    environment:
+      GF_SECURITY_ADMIN_USER: admin
+      GF_SECURITY_ADMIN_PASSWORD: ${DEV_GRAFANA_PASSWORD:-fbn-dev-grafana}
+      GF_USERS_ALLOW_SIGN_UP: "false"
+    volumes:
+      - ./infra/grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./infra/grafana/dashboards:/var/lib/grafana/dashboards:ro
+    ports: ["127.0.0.1:3001:3000"]
+    restart: unless-stopped
+
+volumes:
+  miniodata:

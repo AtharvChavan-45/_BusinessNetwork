@@ -1,0 +1,3 @@
+.fabric/
+fabric.env
+chaincode/fbnaudit/vendor/

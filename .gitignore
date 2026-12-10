@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+backend/target/
+backend/data/
+web/node_modules/
+web/.next/
+web/playwright-report/
+web/test-results/
+mobile/node_modules/
+mobile/.expo/
+mobile/dist/
+blockchain/network/.fabric/
+blockchain/network/fabric.env
+blockchain/chaincode/fbnaudit/vendor/

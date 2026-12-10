@@ -1,0 +1,14 @@
+# Trivy configuration used by CI (GitHub Actions and Jenkins) and locally:
+#   docker run --rm -v "$PWD":/repo aquasec/trivy:latest fs --config /repo/trivy.yaml /repo
+scan:
+  scanners: [vuln, secret, misconfig]
+  skip-dirs:
+    - web/node_modules
+    - mobile/node_modules
+    - web/.next
+    - backend/target
+    - blockchain/network/.fabric
+severity: [CRITICAL, HIGH, MEDIUM]
+vulnerability:
+  ignore-unfixed: true
+exit-code: 0   # report only; image scans in CI fail the build on fixable CRITICAL/HIGH

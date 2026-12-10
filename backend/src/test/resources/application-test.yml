@@ -1,0 +1,13 @@
+# Test profile: PostgreSQL comes from Testcontainers (see IntegrationTestBase). Test-only secrets.
+fbn:
+  seed-demo-data: true
+  security:
+    jwt-secret: test-only-jwt-secret-0123456789abcdefghijklmnopqrstuvwxyz-ABCDEFG
+    encryption-key: dGVzdC1vbmx5LWVuY3J5cHRpb24ta2V5LTMyYnl0ZXM=
+  storage:
+    local-dir: ./target/test-uploads
+  rate-limit:
+    auth-per-minute: 1000
+logging:
+  level:
+    com.fbn: INFO

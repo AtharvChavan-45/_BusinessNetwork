@@ -24,7 +24,8 @@ const DEMO = [
   ["worker1", "Worker"],
   ["customer1", "Customer"],
 ];
-const SHOW_DEMO = process.env.NEXT_PUBLIC_SHOW_DEMO_LOGINS !== "false";
+// Hidden unless explicitly enabled (local development only). Never enable on the public site.
+const SHOW_DEMO = process.env.NEXT_PUBLIC_SHOW_DEMO_LOGINS === "true";
 
 function safeNext(raw: string | null) {
   // Only allow same-site relative paths to avoid open redirects.

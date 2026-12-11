@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+.story { display: grid; grid-template-columns: 1.15fr 1fr; gap: 24px; }
+.friends { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 14px; }
+.friend { background: var(--paper); border-radius: 18px; padding: 12px; text-align: center; }
+.friend .emoji { font-size: 36px; display: block; }
+.friend b { display: block; font-size: 17px; margin-top: 6px; }
+.friend .share { font-size: 26px; font-weight: 800; color: var(--coral-ink); }
+.biz { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin-top: 14px; }
+.biz div { background: var(--sage); border-radius: 16px; padding: 12px 8px; text-align: center; font-size: 15px; line-height: 1.3; font-weight: 600; color: var(--sage-ink); }
+.biz .emoji { display: block; font-size: 32px; margin-bottom: 4px; }
+.vs { display: grid; grid-template-columns: 1fr 70px 1fr; gap: 0; margin-top: 26px; align-items: stretch; }
+.vs-col h2 { margin-bottom: 12px; }
+.prob, .sol { display: flex; gap: 14px; align-items: flex-start; border-radius: 20px; padding: 14px 16px; margin-bottom: 10px; font-size: 17px; line-height: 1.35; height: 92px; }
+.prob { background: #fff; border: 1.5px dashed #d9b3ad; }
+.sol { background: #fff; border: 1.5px solid #bcd3be; }
+.prob .emoji, .sol .emoji { font-size: 32px; }
+.prob b, .sol b { display: block; font-size: 18px; }
+.mid { display: flex; flex-direction: column; padding-top: 52px; }
+.mid span { height: 92px; margin-bottom: 10px; display: grid; place-items: center; font-size: 34px; color: var(--coral-ink); font-weight: 700; }
+.journey { margin-top: 18px; background: var(--coral-soft); border-radius: 32px; padding: 26px; }
+.steps { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; margin-top: 18px; }
+.phone { background: #fff; border-radius: 26px; border: 6px solid #fff; box-shadow: 0 18px 34px -22px rgb(41 37 36 / .5); overflow: hidden; display: flex; flex-direction: column; }
+.screen { background: var(--paper); border-radius: 20px; padding: 12px; height: 230px; display: flex; flex-direction: column; gap: 8px; font-size: 14px; }
+.cap { padding: 12px 8px 6px; font-size: 15.5px; line-height: 1.35; }
+.cap b { display: block; font-size: 17px; margin-bottom: 2px; }
+.num { display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--coral); font-weight: 700; font-size: 14px; margin-right: 6px; }
+.ui-nav { display: flex; justify-content: space-between; align-items: center; font-size: 12px; font-weight: 600; }
+.toggle { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; padding: 2px; font-size: 11px; }
+.toggle i { font-style: normal; padding: 2px 7px; border-radius: 999px; }
+.toggle .on { background: var(--ink); color: #fff; }
+.ui-btn { background: var(--coral); border-radius: 999px; padding: 7px; text-align: center; font-weight: 700; font-size: 13px; }
+.ui-card { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 8px; }
+.cal { display: grid; grid-template-columns: repeat(7, 1fr); gap: 3px; font-size: 10px; }
+.cal i { font-style: normal; aspect-ratio: 1; border-radius: 6px; display: grid; place-items: center; }
+.g { background: #bfe7c8; } .y { background: #f7e08c; } .r { background: #f2a9a3; } .x { background: #e3dfda; color: #9b948e; } .sel { outline: 2.5px solid var(--ink); }
+.photo { height: 70px; border-radius: 10px; background: linear-gradient(135deg, #f6e1c8, #e9c9a6 50%, #d6b08a); display: grid; place-items: center; font-size: 30px; }
+.line { display: flex; justify-content: space-between; font-size: 12.5px; }
+.extras { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 22px; }
+.extra { display: flex; gap: 12px; }
+.extra .emoji { font-size: 36px; }
+.extra h3 { font-size: 19px; margin-bottom: 4px; }
+.extra p { font-size: 15.5px; color: var(--muted); line-height: 1.38; }
+.quote { font-size: 15px; background: var(--paper); border-radius: 12px; padding: 8px 10px; margin-top: 8px; color: var(--ink); }
+</style></head>
+<body>
+<header>
+  <div>
+    <h1>The real problem it <span class="hand">solves</span></h1>
+    <p class="sub">Four friends from Sangli district, Maharashtra, pooled their savings to start small rural businesses together. Running them on notebooks and phone calls caused confusion and arguments. This app fixes that.</p>
+  </div>
+  <div class="brand"><span class="dot"></span>Friends Business Network</div>
+</header>
+
+<div class="story">
+  <div class="card">
+    <h2>👥 The friends and their shares <span class="small">(example from the demo data)</span></h2>
+    <div class="friends">
+      <div class="friend"><span class="emoji">🧑🏽‍💼</span><b>Arjun</b><span class="share">20%</span><div class="small">owner</div></div>
+      <div class="friend"><span class="emoji">👩🏽‍💼</span><b>Bhavna</b><span class="share">30%</span><div class="small">owner</div></div>
+      <div class="friend"><span class="emoji">🧑🏽‍🔧</span><b>Chetan</b><span class="share">10%</span><div class="small">owner + worker</div></div>
+      <div class="friend"><span class="emoji">👨🏽‍💼</span><b>Deepak</b><span class="share">40%</span><div class="small">owner</div></div>
+    </div>
+    <p class="small" style="margin-top:12px">Votes are weighted by shares: big decisions need 80% approval, so no single friend can push something through alone.</p>
+  </div>
+  <div class="card">
+    <h2>🏪 The 5 businesses they run together</h2>
+    <div class="biz">
+      <div><span class="emoji">🚜</span>Tractor hire</div>
+      <div><span class="emoji">⛺</span>Wedding tents & decor</div>
+      <div><span class="emoji">🚰</span>Water tanker</div>
+      <div><span class="emoji">🍛</span>Catering</div>
+      <div><span class="emoji">🔌</span>Generators</div>
+    </div>
+    <p class="small" style="margin-top:12px">Customers are farmers and families in villages like Islampur, Ashta, Tasgaon and Miraj, booking for ploughing season, weddings, water shortages and power cuts.</p>
+  </div>
+</div>
+
+<div class="vs">
+  <div class="vs-col">
+    <h2>😟 Before: notebook + phone calls</h2>
+    <div class="prob"><span class="emoji">📞</span><div><b>Same tractor promised twice</b>Two farmers booked by phone for the same day in sowing season.</div></div>
+    <div class="prob"><span class="emoji">📒</span><div><b>Money doesn't add up</b>Hand-written accounts; nobody is sure where ₹40,000 went.</div></div>
+    <div class="prob"><span class="emoji">😠</span><div><b>“Who decided this?”</b>One friend buys a new generator without asking the others.</div></div>
+    <div class="prob"><span class="emoji">👷</span><div><b>Salary arguments</b>Workers and owners disagree on days worked and pay.</div></div>
+    <div class="prob"><span class="emoji">🗣️</span><div><b>English-only apps</b>Many customers prefer Marathi and give up.</div></div>
+  </div>
+  <div class="mid"><span>→</span><span>→</span><span>→</span><span>→</span><span>→</span></div>
+  <div class="vs-col">
+    <h2>😊 After: Friends Business Network</h2>
+    <div class="sol"><span class="emoji">📅</span><div><b>Live calendar, no double booking</b>Green = free, yellow = few left, red = full. The system blocks overbooking.</div></div>
+    <div class="sol"><span class="emoji">⚖️</span><div><b>Every rupee recorded</b>Each payment creates a balanced ledger entry. Accounts can't be secretly edited.</div></div>
+    <div class="sol"><span class="emoji">🗳️</span><div><b>Fair voting</b>New businesses and big purchases need an 80% weighted vote, with full history.</div></div>
+    <div class="sol"><span class="emoji">✅</span><div><b>Checked, transparent pay</b>Workers check in on their phone; an admin verifies; salary is calculated automatically.</div></div>
+    <div class="sol"><span class="emoji">🇮🇳</span><div><b><span class="mr">मराठी</span> in one tap</b>The whole website switches between English and Marathi.</div></div>
+  </div>
+</div>
+
+<div class="journey">
+  <h2>📱 Real example: <span style="font-weight:500">Sunita from Islampur books a wedding tent for her brother's wedding</span></h2>
+  <div class="steps">
+    <div class="phone"><div class="screen">
+      <div class="ui-nav"><span>● FBN</span><span class="toggle"><i>EN</i><i class="on mr">मराठी</i></span></div>
+      <div class="mr" style="font-size:19px;font-weight:700;line-height:1.2">स्थानिक सेवा बुक करा, प्रामाणिक कंपनी चालवा</div>
+      <div class="ui-btn mr">सेवा पहा →</div>
+      <div class="small" style="font-size:12px">No app download needed: works in any phone browser.</div>
+    </div><div class="cap"><span class="num">1</span><b>Open the website</b>She taps <span class="mr">मराठी</span>; everything switches to Marathi.</div></div>
+
+    <div class="phone"><div class="screen">
+      <div class="photo">⛺</div>
+      <div style="font-weight:700">Wedding tent package (Demo)</div>
+      <div class="line"><span>Shubh Mangal Tent & Decor</span></div>
+      <div class="line"><b>₹25,000 / event</b><span class="pill p-sage" style="font-size:11px;padding:2px 8px">Per event</span></div>
+      <div class="small" style="font-size:11px">Photo: credited · Wikimedia Commons</div>
+    </div><div class="cap"><span class="num">2</span><b>Pick a service</b>Real photos, a clear price and what's included.</div></div>
+
+    <div class="phone"><div class="screen">
+      <div style="font-weight:700">December 2026</div>
+      <div class="cal">
+        <i class="x">14</i><i class="g">15</i><i class="g">16</i><i class="y">17</i><i class="r">18</i><i class="g">19</i><i class="g sel">20</i>
+        <i class="g">21</i><i class="y">22</i><i class="g">23</i><i class="r">24</i><i class="r">25</i><i class="g">26</i><i class="g">27</i>
+      </div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;font-size:10.5px"><span>🟩 free</span><span>🟨 few left</span><span>🟥 full</span></div>
+      <div class="ui-card" style="font-size:12px">Selected: <b>20 Dec</b></div>
+    </div><div class="cap"><span class="num">3</span><b>Choose a date</b>Colours show what's free; full days can't be booked.</div></div>
+
+    <div class="phone"><div class="screen">
+      <div style="font-weight:700">Price check</div>
+      <div class="ui-card">
+        <div class="line"><span>5 tents + 200 chairs</span></div>
+        <div class="line"><span>+ sound system + lights</span></div>
+        <div class="line" style="margin-top:6px"><b>Total</b><b>₹25,000</b></div>
+      </div>
+      <div class="small" style="font-size:11.5px">✔ Tents, chairs, sound and lights are all free that day</div>
+      <div class="ui-btn">Confirm booking</div>
+    </div><div class="cap"><span class="num">4</span><b>See the exact price</b>Calculated by the system, so there are no surprises.</div></div>
+
+    <div class="phone"><div class="screen">
+      <div style="font-weight:700">Pay</div>
+      <div class="ui-card" style="font-size:12.5px">📲 UPI / card online (Razorpay)</div>
+      <div class="ui-card" style="font-size:12.5px">💵 Or pay cash at the office: staff record it</div>
+      <div class="ui-btn">Pay ₹25,000</div>
+      <div class="small" style="font-size:11px">Every payment goes straight into the accounts.</div>
+    </div><div class="cap"><span class="num">5</span><b>Pay her way</b>Online or cash; both are recorded the same way.</div></div>
+
+    <div class="phone"><div class="screen">
+      <div style="font-size:26px">✅</div>
+      <div style="font-weight:700">Booking confirmed</div>
+      <div class="ui-card" style="font-size:12px">BK-2026-000123 · <b>Paid</b><br>20 Dec · Islampur</div>
+      <div class="line" style="font-size:12px"><span>🧾 Invoice (PDF)</span><span>🔔 Alert</span></div>
+      <div class="small" style="font-size:11px">Worker Chetan is assigned and sees the job.</div>
+    </div><div class="cap"><span class="num">6</span><b>Done in 2 minutes</b>Invoice, notification and a worker assigned.</div></div>
+  </div>
+</div>
+
+<div class="extras">
+  <div class="card extra"><span class="emoji">🚜</span><div><h3>Farmer Ramesh, Tasgaon</h3><p>Needs ploughing before sowing. Books “Tractor ploughing with rotavator” at <b>₹900 / hour</b> for 4 hours.</p><div class="quote">Total ₹3,600, worked out by the system.</div></div></div>
+  <div class="card extra"><span class="emoji">🗳️</span><div><h3>Shareholders vote</h3><p>Proposal: start a <b>mobile flour mill</b> visiting villages. Each friend votes from the app.</p><div class="quote">30% approved so far · 80% needed</div></div></div>
+  <div class="card extra"><span class="emoji">👷</span><div><h3>Worker Chetan</h3><p>Taps <b>Check in</b> at 8:52 at the wedding site, submits the work, and an admin verifies it.</p><div class="quote">Salary is calculated only from verified work.</div></div></div>
+  <div class="card extra"><span class="emoji">🧮</span><div><h3>Accountant</h3><p>On the 1st of every month the books close automatically; profit is shared by shareholding after a vote.</p><div class="quote">Debits = credits, always (database-enforced).</div></div></div>
+</div>
+
+<footer><span>Names, villages and amounts are fictional examples from the app's demo data, labelled “(Demo)” in the app.</span><span>Live: business-network-three.vercel.app</span></footer>
+</body></html>

@@ -150,6 +150,7 @@ Uploaded documents and invoices need a safe place, because Render's free disk is
    | `MANAGEMENT_ENDPOINTS_WEB_EXPOSURE_INCLUDE` | `health,info` (hides `/actuator/prometheus` from the public internet) |
    | **Choose ONE:** | |
    | `SEED_DEMO_DATA` | `true` for a **portfolio demo** with fictional "(Demo)" data |
+   | `DEMO_PASSWORD` | a **private** password for all demo accounts (8–72 characters, letters and numbers). Replaces the public local password `Demo@1234` on the live site. |
    | *or* `BOOTSTRAP_ADMIN_EMAIL`, `BOOTSTRAP_ADMIN_PASSWORD`, `BOOTSTRAP_ADMIN_NAME` | for a **real** install: creates your first Super Admin. Keep `SEED_DEMO_DATA=false`. |
 
 4. Click **Create Web Service**. The first Docker build takes several minutes. In the **Logs** you should see:
@@ -178,13 +179,13 @@ Uploaded documents and invoices need a safe place, because Render's free disk is
    - **Framework preset:** Next.js (auto-detected)
    - **Environment Variables:**
      - `NEXT_PUBLIC_API_URL` = `https://<backend>.onrender.com` (no trailing slash)
-     - `NEXT_PUBLIC_SHOW_DEMO_LOGINS` = `true` for a demo, `false` for real use
+     - `NEXT_PUBLIC_SHOW_DEMO_LOGINS` = `false` (keep the demo-account buttons hidden on the public site; leave this variable out, or set it to `false`)
 3. Click **Deploy**. You get `https://<your-app>.vercel.app`.
 4. Go back to **Render** → set `FRONTEND_URL` and `CORS_ALLOWED_ORIGINS` to that exact URL → **Save** (Render redeploys).
 5. Open the site and confirm:
    - The landing page shows services with photos.
    - The **EN / मराठी** button switches the language.
-   - Sign in works (demo: `customer1@fbn-demo.local` / `Demo@1234`).
+   - Sign in works with a demo account and your private `DEMO_PASSWORD`.
 
 > `NEXT_PUBLIC_*` values are built into the website and are visible to everyone. Never put a secret in a `NEXT_PUBLIC_` variable.
 > If you change `NEXT_PUBLIC_API_URL`, **redeploy** on Vercel so the new value is built in.
@@ -251,7 +252,7 @@ npm install -g eas-cli
 eas login
 # point the app at your live backend
 echo 'EXPO_PUBLIC_API_URL=https://<backend>.onrender.com' > .env
-echo 'EXPO_PUBLIC_SHOW_DEMO_LOGINS=true' >> .env      # false for real use
+echo 'EXPO_PUBLIC_SHOW_DEMO_LOGINS=false' >> .env     # keep the demo buttons hidden in a shared APK
 eas build:configure
 eas build -p android --profile preview               # produces an installable .apk link
 ```

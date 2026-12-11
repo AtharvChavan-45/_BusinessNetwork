@@ -1,0 +1,31 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Reenie+Beanie&family=Noto+Sans+Devanagari:wght@500;700&display=swap");
+:root {
+  --paper: #fdfcf8; --ink: #292524; --muted: #6b635d; --line: #e7e2da;
+  --coral: #ffb7b2; --coral-ink: #b4473c; --coral-soft: #fff1ef;
+  --sage: #e8efe8; --sage-ink: #33483a; --lav: #efedf4; --lav-ink: #4b4470;
+  --sky: #e6f0fa; --sky-ink: #1f5a8a; --amber: #fff4d6; --amber-ink: #7a5400;
+  --stone: #292524;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { width: 1920px; background: var(--paper); color: var(--ink); font-family: "Outfit", "Noto Sans Devanagari", system-ui, sans-serif; padding: 56px 64px 48px; }
+.mr { font-family: "Noto Sans Devanagari", "Outfit", sans-serif; }
+.hand { font-family: "Reenie Beanie", cursive; color: var(--coral-ink); font-weight: 400; }
+header { display: flex; align-items: flex-end; justify-content: space-between; margin-bottom: 36px; }
+header .brand { display: flex; align-items: center; gap: 14px; font-weight: 600; font-size: 22px; }
+.dot { width: 40px; height: 40px; border-radius: 50%; background: var(--coral); display: grid; place-items: center; box-shadow: 0 6px 18px -6px var(--coral); }
+.dot::after { content: ""; width: 12px; height: 12px; border-radius: 50%; background: #fff; }
+h1 { font-size: 64px; line-height: 1.02; letter-spacing: -0.02em; font-weight: 700; }
+h1 .hand { font-size: 1.25em; }
+.sub { font-size: 24px; color: var(--muted); margin-top: 10px; max-width: 1100px; }
+h2 { font-size: 30px; font-weight: 700; letter-spacing: -0.01em; }
+.card { background: #fff; border: 1.5px solid var(--line); border-radius: 26px; padding: 22px 24px; box-shadow: 0 14px 30px -22px rgb(41 37 36 / 0.35); }
+.pill { display: inline-flex; align-items: center; gap: 6px; border-radius: 999px; padding: 5px 13px; font-size: 15px; font-weight: 600; white-space: nowrap; }
+.p-coral { background: var(--coral-soft); color: var(--coral-ink); }
+.p-sage { background: var(--sage); color: var(--sage-ink); }
+.p-lav { background: var(--lav); color: var(--lav-ink); }
+.p-sky { background: var(--sky); color: var(--sky-ink); }
+.p-amber { background: var(--amber); color: var(--amber-ink); }
+.p-ink { background: var(--stone); color: #fff; }
+.emoji { font-size: 34px; line-height: 1; }
+.small { font-size: 16px; color: var(--muted); line-height: 1.4; }
+footer { margin-top: 30px; display: flex; justify-content: space-between; color: var(--muted); font-size: 15px; }

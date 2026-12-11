@@ -15,3 +15,6 @@ mobile/dist/
 blockchain/network/.fabric/
 blockchain/network/fabric.env
 blockchain/chaincode/fbnaudit/vendor/
+
+# Private notes kept only on this laptop (e.g. demo account list)
+*.local.md

@@ -4,13 +4,13 @@ import { Button, Card, ErrorText, Field, H1, P, Screen } from "../components/ui"
 import { useAuth } from "../lib/auth";
 import { API_URL, errorText } from "../lib/api";
 
-// Fictional demo accounts created by the backend's dev-profile seeder (see README). Hidden when EXPO_PUBLIC_SHOW_DEMO_LOGINS=false.
+// Fictional demo accounts created by the backend's dev-profile seeder (see README). Shown only when EXPO_PUBLIC_SHOW_DEMO_LOGINS=true (local development).
 const DEMO = [
   ["Admin", "admin@fbn-demo.local"], ["Accountant", "accountant@fbn-demo.local"], ["Shareholder F1", "f1@fbn-demo.local"],
   ["Shareholder F3 + worker", "f3@fbn-demo.local"], ["Worker", "worker1@fbn-demo.local"], ["Customer", "customer1@fbn-demo.local"],
 ] as const;
 const DEMO_PASSWORD = "Demo@1234";
-const SHOW_DEMO = process.env.EXPO_PUBLIC_SHOW_DEMO_LOGINS !== "false";
+const SHOW_DEMO = process.env.EXPO_PUBLIC_SHOW_DEMO_LOGINS === "true";
 
 export default function LoginScreen() {
   const { login } = useAuth();

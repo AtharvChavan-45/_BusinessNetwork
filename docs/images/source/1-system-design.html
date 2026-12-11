@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+.flow { display: grid; grid-template-columns: 250px 36px 270px 36px 300px 36px 560px 36px 1fr; align-items: stretch; }
+.arrow { display: grid; place-items: center; color: var(--coral-ink); font-size: 34px; font-weight: 700; }
+.col-title { font-size: 15px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-bottom: 12px; }
+.col { display: flex; flex-direction: column; }
+.stack { display: flex; flex-direction: column; gap: 12px; flex: 1; }
+.person { display: flex; align-items: center; gap: 12px; background: #fff; border: 1.5px solid var(--line); border-radius: 18px; padding: 11px 14px; font-size: 18px; font-weight: 600; }
+.person .emoji { font-size: 28px; }
+.person small { display: block; font-size: 13.5px; font-weight: 500; color: var(--muted); }
+.app { flex: 1; display: flex; flex-direction: column; gap: 8px; }
+.app h3 { font-size: 24px; display: flex; align-items: center; gap: 10px; }
+.app p { font-size: 16px; color: var(--muted); line-height: 1.4; }
+.door { background: var(--stone); color: #fff; border-radius: 26px; padding: 22px; flex: 1; display: flex; flex-direction: column; gap: 14px; }
+.door h3 { font-size: 24px; }
+.door .row { display: flex; gap: 10px; align-items: flex-start; font-size: 16px; line-height: 1.35; color: #e9e4de; }
+.door .row b { color: #fff; }
+.brain { background: linear-gradient(160deg, #fff 0%, var(--coral-soft) 100%); border: 2px solid var(--coral); border-radius: 30px; padding: 22px; flex: 1; }
+.brain h3 { font-size: 26px; display: flex; align-items: center; gap: 10px; }
+.mods { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 14px; }
+.mod { background: #fff; border: 1.5px solid var(--line); border-radius: 16px; padding: 10px 12px; font-size: 15.5px; line-height: 1.3; }
+.mod b { display: block; font-size: 16.5px; }
+.mod span { color: var(--muted); }
+.store { display: flex; gap: 14px; align-items: flex-start; }
+.store .emoji { font-size: 38px; }
+.store h4 { font-size: 20px; }
+.store p { font-size: 15.5px; color: var(--muted); line-height: 1.35; margin-top: 3px; }
+.bottom { display: grid; grid-template-columns: 1fr 1.6fr; gap: 24px; margin-top: 28px; }
+.pipe { display: flex; align-items: center; gap: 10px; margin-top: 14px; }
+.step { flex: 1; background: #fff; border: 1.5px solid var(--line); border-radius: 18px; padding: 12px; text-align: center; font-size: 15px; line-height: 1.3; }
+.step .emoji { font-size: 28px; display: block; margin-bottom: 4px; }
+.step b { font-size: 16px; }
+.journey { margin-top: 28px; background: var(--sage); border-radius: 30px; padding: 22px 26px; }
+.journey ol { list-style: none; display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; margin-top: 14px; counter-reset: s; }
+.journey li { background: #fff; border-radius: 18px; padding: 14px; font-size: 16px; line-height: 1.35; position: relative; padding-top: 40px; counter-increment: s; }
+.journey li::before { content: counter(s); position: absolute; top: 10px; left: 14px; width: 24px; height: 24px; border-radius: 50%; background: var(--coral); color: var(--ink); font-weight: 700; font-size: 14px; display: grid; place-items: center; }
+.journey li b { display: block; font-size: 17px; margin-bottom: 2px; }
+.ext { display: flex; flex-direction: column; gap: 10px; margin-top: 14px; }
+.ext .row { display: flex; gap: 12px; align-items: center; background: #fff; border: 1.5px solid var(--line); border-radius: 16px; padding: 10px 14px; font-size: 16px; }
+.ext .row .emoji { font-size: 26px; }
+</style></head>
+<body>
+<header>
+  <div>
+    <h1>How the whole system <span class="hand">works</span></h1>
+    <p class="sub">Friends Business Network: from a customer's phone in a Sangli village to the database, and back. Left to right, like a restaurant: guests → waiters → security → kitchen → storeroom.</p>
+  </div>
+  <div class="brand"><span class="dot"></span>Friends Business Network</div>
+</header>
+
+<div class="flow">
+  <!-- 1 People -->
+  <div class="col">
+    <div class="col-title">① Who uses it</div>
+    <div class="stack">
+      <div class="person"><span class="emoji">🧑‍🌾</span><div>Customer<small>books tractor, tent, tanker</small></div></div>
+      <div class="person"><span class="emoji">👷</span><div>Worker<small>jobs, check-in, pay</small></div></div>
+      <div class="person"><span class="emoji">🤝</span><div>Shareholder<small>owns shares, votes</small></div></div>
+      <div class="person"><span class="emoji">🧮</span><div>Accountant<small>ledger, closing</small></div></div>
+      <div class="person"><span class="emoji">🛠️</span><div>Admin<small>runs daily operations</small></div></div>
+      <div class="person"><span class="emoji">👑</span><div>Super Admin<small>company settings</small></div></div>
+    </div>
+  </div>
+  <div class="arrow">→</div>
+
+  <!-- 2 Apps -->
+  <div class="col">
+    <div class="col-title">② The apps they open</div>
+    <div class="stack">
+      <div class="card app">
+        <h3><span class="emoji">💻</span>Website</h3>
+        <p>Next.js + React. English / <span class="mr">मराठी</span> button, light & dark mode, 6 role dashboards.</p>
+        <span class="pill p-ink">▲ Hosted on Vercel</span>
+        <p style="margin-top:6px">🏠 Home · 🛒 Services · 📅 Booking calendar · 💳 Pay · 📊 Dashboards · 🗳️ Votes · 🧾 Invoices</p>
+      </div>
+      <div class="card app">
+        <h3><span class="emoji">📱</span>Mobile app</h3>
+        <p>Expo React Native for Android & iPhone. Same login, same data.</p>
+        <span class="pill p-lav">Built with Expo EAS (APK)</span>
+        <p style="margin-top:6px">Workers check in from the field; shareholders vote from anywhere.</p>
+      </div>
+      <div class="card app" style="background:var(--amber)">
+        <h3 style="font-size:20px">🔁 One shared brain</h3>
+        <p style="color:var(--amber-ink)">Website and app both talk to the <b>same backend API</b>, so data is always the same everywhere.</p>
+      </div>
+    </div>
+  </div>
+  <div class="arrow">→</div>
+
+  <!-- 3 Security door -->
+  <div class="col">
+    <div class="col-title">③ The security door</div>
+    <div class="door">
+      <h3>🔐 Every request is checked</h3>
+      <div class="row">🔒 <span><b>HTTPS</b>: data is encrypted on the way.</span></div>
+      <div class="row">🎫 <span><b>JWT login token</b>: like an ID card shown at every counter.</span></div>
+      <div class="row">🧑‍⚖️ <span><b>Role check</b>: a customer can never open the accountant's pages.</span></div>
+      <div class="row">🚦 <span><b>Rate limit (Redis)</b>: stops password-guessing attacks.</span></div>
+      <div class="row">🌐 <span><b>CORS</b>: only our own website may call the API.</span></div>
+    </div>
+  </div>
+  <div class="arrow">→</div>
+
+  <!-- 4 Backend -->
+  <div class="col">
+    <div class="col-title">④ The brain: backend API</div>
+    <div class="brain">
+      <h3>☕ Spring Boot (Java 21) <span class="pill p-ink" style="margin-left:auto">Docker · Render</span></h3>
+      <div class="mods">
+        <div class="mod"><b>📅 Bookings & calendar</b><span>live availability, no double booking</span></div>
+        <div class="mod"><b>💳 Payments</b><span>Razorpay (UPI/card) or cash</span></div>
+        <div class="mod"><b>📒 Accounting</b><span>double-entry ledger, P&L, balance sheet</span></div>
+        <div class="mod"><b>🗳️ Voting</b><span>80% weighted shareholder approval</span></div>
+        <div class="mod"><b>👷 Workers & salary</b><span>6 pay models, verified attendance</span></div>
+        <div class="mod"><b>📄 Documents</b><span>invoices, agreements, versions</span></div>
+        <div class="mod"><b>🔔 Notifications</b><span>live updates (SSE), email, SMS</span></div>
+        <div class="mod"><b>🕵️ Audit trail</b><span>who changed what, hash-chained</span></div>
+        <div class="mod"><b>📊 Reports</b><span>dashboards, CSV / PDF export</span></div>
+        <div class="mod"><b>⏰ Auto jobs</b><span>monthly closing on the 1st, reminders</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="arrow">→</div>
+
+  <!-- 5 Storage -->
+  <div class="col">
+    <div class="col-title">⑤ Where data lives</div>
+    <div class="stack">
+      <div class="card store"><span class="emoji">🐘</span><div><h4>PostgreSQL <span class="pill p-sage">Neon</span></h4><p>The main register: users, bookings, money. ACID-safe; database rules block unbalanced accounts.</p></div></div>
+      <div class="card store"><span class="emoji">⚡</span><div><h4>Redis <span class="pill p-coral">Upstash</span></h4><p>Fast counter for login attempts and rate limits.</p></div></div>
+      <div class="card store"><span class="emoji">🗄️</span><div><h4>File storage <span class="pill p-sky">Supabase</span></h4><p>PDF invoices and documents (MinIO on the laptop).</p></div></div>
+      <div class="card store"><span class="emoji">⛓️</span><div><h4>Blockchain <span class="pill p-lav">Hyperledger Fabric</span></h4><p>Only fingerprints (hashes) of key events, never personal or bank data. Optional.</p></div></div>
+    </div>
+  </div>
+</div>
+
+<div class="journey">
+  <h2>🎬 One real request, step by step: <span style="font-weight:500">Sunita (example customer) books a wedding tent for 20 December</span></h2>
+  <ol>
+    <li><b>Tap “Book”</b>On her phone, she picks a green date on the calendar.</li>
+    <li><b>Security door</b>Her login token and role are checked; HTTPS keeps it private.</li>
+    <li><b>Lock & check</b>The backend locks the tent rows, so nobody else can grab the last tent at the same second.</li>
+    <li><b>Save together</b>Booking + payment + ledger entry are saved in <u>one</u> database transaction: all or nothing.</li>
+    <li><b>Leave a trail</b>An audit record (and optional blockchain hash) proves it was never edited later.</li>
+    <li><b>Tell everyone</b>Sunita gets a PDF invoice; the admin and the assigned worker get a live alert.</li>
+  </ol>
+</div>
+
+<div class="bottom">
+  <div class="card">
+    <h2>🌍 Outside services we connect to</h2>
+    <div class="ext">
+      <div class="row"><span class="emoji">💳</span><span><b>Razorpay</b>: online payments (test/sandbox mode, no real money)</span></div>
+      <div class="row"><span class="emoji">🖼️</span><span><b>Wikimedia Commons</b>: openly licensed service photos, credited</span></div>
+      <div class="row"><span class="emoji">✉️</span><span><b>Email (SMTP) & SMS</b>: password reset, booking alerts (optional)</span></div>
+    </div>
+  </div>
+  <div class="card">
+    <h2>🏭 How code reaches users (DevOps)</h2>
+    <div class="pipe">
+      <div class="step"><span class="emoji">👨‍💻</span><b>Write code</b><br>push to GitHub</div><span class="arrow">→</span>
+      <div class="step"><span class="emoji">🤖</span><b>Auto-check</b><br>GitHub Actions / Jenkins run 54 backend + 19 browser tests</div><span class="arrow">→</span>
+      <div class="step"><span class="emoji">🔍</span><b>Quality & safety</b><br>SonarQube + Trivy security scan</div><span class="arrow">→</span>
+      <div class="step"><span class="emoji">📦</span><b>Package</b><br>Docker image</div><span class="arrow">→</span>
+      <div class="step"><span class="emoji">🚀</span><b>Go live</b><br>Render + Vercel auto-deploy</div><span class="arrow">→</span>
+      <div class="step"><span class="emoji">📈</span><b>Watch</b><br>Prometheus + Grafana, Render logs</div>
+    </div>
+  </div>
+</div>
+
+<footer><span>All people, businesses and amounts in the demo are fictional and labelled “(Demo)”.</span><span>Live: business-network-three.vercel.app</span></footer>
+</body></html>

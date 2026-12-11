@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.layer { display: flex; flex-direction: column; gap: 12px; }
+.layer-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.layer-head h2 { display: flex; align-items: center; gap: 10px; font-size: 26px; }
+.where { font-size: 14px; font-weight: 700; border-radius: 12px; padding: 6px 12px; text-align: right; line-height: 1.2; }
+.where small { display: block; font-weight: 500; font-size: 12px; opacity: .8; }
+.tools { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.tool { background: var(--paper); border-radius: 14px; padding: 9px 11px; font-size: 14.5px; line-height: 1.3; }
+.tool b { display: block; font-size: 16px; }
+.tool span { color: var(--muted); }
+.plain { font-size: 15.5px; color: var(--muted); line-height: 1.4; }
+.acid { background: var(--stone); color: #fff; border-radius: 30px; padding: 24px 26px; margin-top: 22px; }
+.acid h2 { color: #fff; }
+.acid .sub2 { color: #d6cfc7; font-size: 17px; margin-top: 4px; }
+.acid-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 16px; }
+.letter { background: #3a3431; border-radius: 22px; padding: 16px; }
+.letter .big { font-size: 46px; font-weight: 800; color: var(--coral); line-height: 1; }
+.letter h3 { font-size: 20px; margin: 4px 0 6px; }
+.letter p { font-size: 15.5px; color: #e9e4de; line-height: 1.4; }
+.letter .eg { margin-top: 10px; background: #292524; border-radius: 12px; padding: 9px 11px; font-size: 14.5px; color: #fff; line-height: 1.38; }
+.letter .how { margin-top: 8px; font-size: 13.5px; color: var(--coral); }
+.row2 { display: grid; grid-template-columns: 1.25fr 1fr; gap: 20px; margin-top: 22px; }
+.devops { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px; }
+.dv { background: var(--paper); border-radius: 16px; padding: 12px; font-size: 14.5px; line-height: 1.35; }
+.dv .emoji { font-size: 28px; display: block; margin-bottom: 4px; }
+.dv b { display: block; font-size: 16.5px; }
+.dv span { color: var(--muted); }
+.deploy { display: flex; flex-direction: column; gap: 9px; margin-top: 14px; }
+.dep { display: grid; grid-template-columns: 34px 1fr 26px 190px; align-items: center; gap: 10px; background: var(--paper); border-radius: 14px; padding: 9px 12px; font-size: 15.5px; }
+.dep .emoji { font-size: 26px; }
+.dep .to { color: var(--coral-ink); font-weight: 700; font-size: 22px; text-align: center; }
+.dep .plat { font-weight: 700; text-align: center; border-radius: 10px; padding: 6px 8px; }
+.free { margin-top: 12px; background: var(--sage); color: var(--sage-ink); border-radius: 14px; padding: 10px 14px; font-weight: 600; font-size: 16px; }
+.chain { display: flex; align-items: center; gap: 6px; margin-top: 8px; font-size: 13.5px; }
+.chain i { font-style: normal; background: var(--lav); color: var(--lav-ink); border-radius: 8px; padding: 4px 8px; font-family: ui-monospace, Menlo, monospace; }
+</style></head>
+<body>
+<header>
+  <div>
+    <h1>The tools behind it, and <span class="hand">why</span></h1>
+    <p class="sub">Each tool explained by the job it does, plus where it runs on the internet. Everything is deployed on <b>free plans (₹0)</b>.</p>
+  </div>
+  <div class="brand"><span class="dot"></span>Friends Business Network</div>
+</header>
+
+<div class="grid">
+  <!-- Frontend -->
+  <div class="card layer">
+    <div class="layer-head"><h2>💻 Website</h2><div class="where p-ink">▲ Vercel<small>free Hobby plan</small></div></div>
+    <p class="plain">What customers and staff see and click: the shop window.</p>
+    <div class="tools">
+      <div class="tool"><b>Next.js + React</b><span>pages & screens</span></div>
+      <div class="tool"><b>TypeScript</b><span>catches mistakes early</span></div>
+      <div class="tool"><b>Tailwind + shadcn/ui</b><span>design, light/dark</span></div>
+      <div class="tool"><b>FullCalendar</b><span>booking calendar</span></div>
+      <div class="tool"><b>Recharts</b><span>money charts</span></div>
+      <div class="tool"><b>Axios</b><span>talks to the API</span></div>
+      <div class="tool"><b>English / <span class="mr">मराठी</span></b><span>own translation system</span></div>
+      <div class="tool"><b>Playwright</b><span>robot clicks through the site (19 tests)</span></div>
+    </div>
+  </div>
+
+  <!-- Mobile -->
+  <div class="card layer">
+    <div class="layer-head"><h2>📱 Mobile app</h2><div class="where p-lav">Expo EAS<small>free Android APK build</small></div></div>
+    <p class="plain">The same business in your pocket: for workers in the field and owners on the move.</p>
+    <div class="tools">
+      <div class="tool"><b>Expo + React Native</b><span>one code → Android & iPhone</span></div>
+      <div class="tool"><b>React Navigation</b><span>screens & bottom tabs</span></div>
+      <div class="tool"><b>Secure Store</b><span>keeps login safe on the phone</span></div>
+      <div class="tool"><b>Same API</b><span>same data as the website</span></div>
+    </div>
+    <div class="layer-head" style="margin-top:6px"><h2>🌍 Outside helpers</h2></div>
+    <div class="tools">
+      <div class="tool"><b>Razorpay</b><span>UPI / card payments (sandbox)</span></div>
+      <div class="tool"><b>Wikimedia Commons</b><span>free, credited photos</span></div>
+    </div>
+  </div>
+
+  <!-- Backend -->
+  <div class="card layer" style="border-color:var(--coral)">
+    <div class="layer-head"><h2>☕ Backend API</h2><div class="where p-ink">Render<small>free web service · Docker</small></div></div>
+    <p class="plain">The brain: every rule (prices, votes, salary, accounts) is checked here, not in the browser.</p>
+    <div class="tools">
+      <div class="tool"><b>Java 21 + Spring Boot</b><span>the main program</span></div>
+      <div class="tool"><b>Spring Security + JWT</b><span>login & 6 roles</span></div>
+      <div class="tool"><b>Hibernate / JPA</b><span>reads & writes data</span></div>
+      <div class="tool"><b>Flyway</b><span>versioned database changes (V1–V9)</span></div>
+      <div class="tool"><b>Swagger</b><span>live API documentation</span></div>
+      <div class="tool"><b>JUnit + Mockito + Testcontainers</b><span>54 automatic tests</span></div>
+    </div>
+  </div>
+
+  <!-- Data -->
+  <div class="card layer">
+    <div class="layer-head"><h2>🐘 Database</h2><div class="where p-sage">Neon<small>free serverless Postgres</small></div></div>
+    <p class="plain"><b>PostgreSQL</b>: the company's permanent register. 66 tables: bookings, ledger, votes, salaries. ACID-safe (see below), with database rules that block bad data.</p>
+    <div class="layer-head"><h2>⚡ Redis</h2><div class="where p-coral">Upstash<small>free serverless Redis</small></div></div>
+    <p class="plain">A super-fast counter: limits how often someone can try a password (stops attacks).</p>
+  </div>
+
+  <div class="card layer">
+    <div class="layer-head"><h2>🗄️ File storage</h2><div class="where p-sky">Supabase<small>free · MinIO on laptop</small></div></div>
+    <p class="plain">A safe, private cupboard for PDF invoices, share certificates and agreements. Files never go on the blockchain.</p>
+    <div class="layer-head"><h2>⛓️ Blockchain</h2><div class="where p-lav">Hyperledger Fabric<small>optional · runs locally</small></div></div>
+    <p class="plain">A tamper-proof notary. Only a <b>fingerprint (hash)</b> of important events is stored, never names, phone numbers or bank details. If anyone edits old records, the fingerprints stop matching.</p>
+    <div class="chain"><i>event</i>→<i>SHA-256 hash</i>→<i>linked to previous hash</i>→<i>Fabric ledger</i></div>
+  </div>
+
+  <div class="card layer">
+    <div class="layer-head"><h2>🔐 Security, built in</h2></div>
+    <div class="tools">
+      <div class="tool"><b>BCrypt</b><span>passwords stored scrambled</span></div>
+      <div class="tool"><b>AES-256 encryption</b><span>bank details locked in the DB</span></div>
+      <div class="tool"><b>Maker–checker</b><span>nobody approves their own refund or salary</span></div>
+      <div class="tool"><b>Audit log</b><span>who changed what, when, from where</span></div>
+      <div class="tool"><b>Account lockout</b><span>5 wrong passwords → 15 min pause</span></div>
+      <div class="tool"><b>CORS + HTTPS</b><span>only our site, always encrypted</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="acid">
+  <h2>🧪 ACID: why the money and bookings can be trusted</h2>
+  <p class="sub2">ACID is a promise the database (PostgreSQL) keeps for every “transaction” (a group of changes saved together). Here is what it means in this business:</p>
+  <div class="acid-grid">
+    <div class="letter"><div class="big">A</div><h3>Atomicity: all or nothing</h3><p>A booking, its payment and its ledger entry are saved together.</p><div class="eg">If the internet drops halfway, nothing is half-saved: no booking without a payment record.</div><div class="how">How: one @Transactional database transaction</div></div>
+    <div class="letter"><div class="big">C</div><h3>Consistency: rules never break</h3><p>Every ₹ received is matched by an equal ₹ recorded elsewhere (double-entry).</p><div class="eg">If an entry doesn't balance (debits ≠ credits), the database itself refuses to save it.</div><div class="how">How: database trigger checks every journal entry</div></div>
+    <div class="letter"><div class="big">I</div><h3>Isolation: no clashes</h3><p>Two customers click the last free tractor at the same second.</p><div class="eg">The database locks the tractor's row: one gets it, the other sees “Fully booked”. Never double-booked.</div><div class="how">How: row lock (SELECT … FOR UPDATE)</div></div>
+    <div class="letter"><div class="big">D</div><h3>Durability: saved means saved</h3><p>Once the screen says “Booking confirmed”, it is on disk.</p><div class="eg">Even if the server restarts a second later, the booking and payment are still there.</div><div class="how">How: PostgreSQL write-ahead log, hosted on Neon</div></div>
+  </div>
+</div>
+
+<div class="row2">
+  <div class="card">
+    <h2>🏭 DevOps: the factory that tests, packs and ships the code</h2>
+    <div class="devops">
+      <div class="dv"><span class="emoji">🐙</span><b>Git + GitHub</b><span>stores every version of the code</span></div>
+      <div class="dv"><span class="emoji">🤖</span><b>GitHub Actions</b><span>runs all tests on every push, automatically</span></div>
+      <div class="dv"><span class="emoji">🧑‍🏭</span><b>Jenkins</b><span>same pipeline on our own server</span></div>
+      <div class="dv"><span class="emoji">📦</span><b>Docker + Compose</b><span>packs the app to run the same everywhere</span></div>
+      <div class="dv"><span class="emoji">🔍</span><b>SonarQube</b><span>code-quality score and bug finder</span></div>
+      <div class="dv"><span class="emoji">🛡️</span><b>Trivy</b><span>scans libraries & images for security holes</span></div>
+      <div class="dv"><span class="emoji">📈</span><b>Prometheus</b><span>records speed, errors, memory every few seconds</span></div>
+      <div class="dv"><span class="emoji">📊</span><b>Grafana</b><span>turns those numbers into easy dashboards</span></div>
+    </div>
+    <div style="margin-top:16px;background:var(--amber);border-radius:18px;padding:14px 16px">
+      <b style="font-size:17px;color:var(--amber-ink)">🔁 What happens automatically on every code push</b>
+      <div style="display:flex;align-items:center;gap:8px;margin-top:10px;font-size:15px;flex-wrap:wrap">
+        <span class="pill p-ink">1 · 54 backend tests</span>→<span class="pill p-ink">2 · 19 browser tests</span>→<span class="pill p-ink">3 · SonarQube</span>→<span class="pill p-ink">4 · Trivy scan</span>→<span class="pill p-ink">5 · Docker build</span>→<span class="pill p-sage">6 · Live on Render + Vercel</span>
+      </div>
+      <p style="font-size:14.5px;color:var(--amber-ink);margin-top:8px">If any step fails, the change is stopped before customers ever see it.</p>
+    </div>
+  </div>
+  <div class="card">
+    <h2>🚀 What runs where (all free)</h2>
+    <div class="deploy">
+      <div class="dep"><span class="emoji">💻</span><span>Website (Next.js)</span><span class="to">→</span><span class="plat p-ink">Vercel</span></div>
+      <div class="dep"><span class="emoji">☕</span><span>Backend API (Spring Boot, Docker)</span><span class="to">→</span><span class="plat p-ink">Render</span></div>
+      <div class="dep"><span class="emoji">🐘</span><span>Database (PostgreSQL)</span><span class="to">→</span><span class="plat p-sage">Neon</span></div>
+      <div class="dep"><span class="emoji">⚡</span><span>Rate limiting (Redis)</span><span class="to">→</span><span class="plat p-coral">Upstash</span></div>
+      <div class="dep"><span class="emoji">🗄️</span><span>Documents (file storage)</span><span class="to">→</span><span class="plat p-sky">Supabase</span></div>
+      <div class="dep"><span class="emoji">📱</span><span>Mobile app (Android APK)</span><span class="to">→</span><span class="plat p-lav">Expo EAS</span></div>
+      <div class="dep"><span class="emoji">🐙</span><span>Code + automatic checks</span><span class="to">→</span><span class="plat p-amber">GitHub</span></div>
+    </div>
+    <div class="free">💰 Total hosting cost: ₹0. Every service above is on its free plan.</div>
+  </div>
+</div>
+
+<footer><span>Monitoring (Prometheus + Grafana) and the blockchain network run on the developer laptop; the online demo uses Render's built-in logs.</span><span>Live: business-network-three.vercel.app</span></footer>
+</body></html>

@@ -160,7 +160,7 @@ public class DemoDataSeeder {
         log.info("Seeding FICTIONAL demo data through the application workflows ...");
         try {
             seed();
-            log.info("Demo data seeded in {} ms. Log in with any *{} account, password {}", System.currentTimeMillis() - started, DOMAIN, PASSWORD);
+            log.info("Demo data seeded in {} ms. Log in with any *{} account (password: DEMO_PASSWORD if set, otherwise the local demo password)", System.currentTimeMillis() - started, DOMAIN);
         } catch (Exception e) {
             log.error("Demo seed failed part-way. Reset the database (scripts/reset-db.sh) and restart to seed again.", e);
         }

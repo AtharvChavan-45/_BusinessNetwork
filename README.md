@@ -1,7 +1,9 @@
 # Friends Business Network (FBN)
 
 **Live demo:** https://business-network-three.vercel.app (website) · https://fbn-backend.onrender.com/actuator/health (API)
-Demo login: `customer1@fbn-demo.local` / `Demo@1234` (all demo data is fictional). The free backend sleeps when idle, so the first visit can take about a minute.
+All demo data is fictional. Demo logins are available on request. The free backend sleeps when idle, so the first visit can take about a minute.
+
+**Overview in pictures:** [How the system works](docs/images/1-system-design.png) · [The real problem it solves](docs/images/2-real-world-problem.png) · [Tech stack, ACID and deployment](docs/images/3-tech-stack.png)
 
 A platform for a group of friends who pool capital into one company and run several small businesses through it,
 such as tent and chair rental, water tankers, catering and generators. It covers:
@@ -73,7 +75,7 @@ the first login.
 With `SEED_DEMO_DATA=true`, or the backend's `dev` profile, an empty database is seeded with clearly labelled
 fictional records. Names end in "(Demo)" and emails use the reserved `@fbn-demo.local` domain.
 
-The password for every demo account is **`Demo@1234`**.
+When you run it on your own machine, every demo account uses the local password **`Demo@1234`**. On a public deployment, set a private `DEMO_PASSWORD` (see [DEPLOY_PROJECT.md](DEPLOY_PROJECT.md)); the local password then no longer works there.
 
 | Email | Roles |
 |---|---|
@@ -97,7 +99,7 @@ Seeded records:
 - complaints
 - one monthly closing
 
-Never enable demo data in production. Set `SHOW_DEMO_LOGINS=false` to hide the demo buttons on the login screens.
+Never enable demo data in production. The demo-account buttons on the login screens are hidden unless you set `NEXT_PUBLIC_SHOW_DEMO_LOGINS=true` / `EXPO_PUBLIC_SHOW_DEMO_LOGINS=true` for local development.
 
 ## Modules
 

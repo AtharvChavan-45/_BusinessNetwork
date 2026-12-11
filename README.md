@@ -1,5 +1,8 @@
 # Friends Business Network (FBN)
 
+**Live demo:** https://business-network-three.vercel.app (website) · https://fbn-backend.onrender.com/actuator/health (API)
+Demo login: `customer1@fbn-demo.local` / `Demo@1234` (all demo data is fictional). The free backend sleeps when idle, so the first visit can take about a minute.
+
 A platform for a group of friends who pool capital into one company and run several small businesses through it,
 such as tent and chair rental, water tankers, catering and generators. It covers:
 

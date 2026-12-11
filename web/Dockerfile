@@ -17,7 +17,12 @@ RUN npm run build
 FROM node:24-alpine
 WORKDIR /app
 ENV NODE_ENV=production NEXT_TELEMETRY_DISABLED=1 PORT=3000 HOSTNAME=0.0.0.0
-RUN addgroup -S fbn && adduser -S fbn -G fbn
+# The running site only needs `node`. Remove npm, yarn and corepack (and their bundled libraries, e.g. tar)
+# so the runtime image carries fewer packages to patch, then apply Alpine security updates.
+RUN apk upgrade --no-cache \
+    && rm -rf /usr/local/lib/node_modules/npm /usr/local/lib/node_modules/corepack /opt/yarn-* \
+              /usr/local/bin/npm /usr/local/bin/npx /usr/local/bin/corepack /usr/local/bin/yarn /usr/local/bin/yarnpkg \
+    && addgroup -S fbn && adduser -S fbn -G fbn
 COPY --from=build --chown=fbn:fbn /app/.next/standalone ./
 COPY --from=build --chown=fbn:fbn /app/.next/static ./.next/static
 COPY --from=build --chown=fbn:fbn /app/public ./public

@@ -1,0 +1,18 @@
+# Accepted findings, reviewed 2026-12-11. Trivy reads this file automatically.
+# Each entry: why it does not affect this application, and when to re-check.
+# Everything else in the backend was fixed by upgrading to patched versions (see backend/pom.xml).
+
+# Spring Framework 6.2.x: fixed only in Spring Framework 7.0.9 (Spring Boot 4). No open-source 6.2 fix exists.
+# Re-check: when a Spring Boot 3.5.x release ships a fixed Spring Framework, or when moving to Spring Boot 4.
+
+# GHSA-j9f9-w8pj-32f8 (CRITICAL): SSE stream corruption while rendering fragments.
+# Not used: the app's SSE notifications use a plain SseEmitter with JSON events; no fragment rendering.
+CVE-2026-47890 exp:2027-06-30
+
+# GHSA-pc63-qcmh-9cmg (CRITICAL): improper path limitation in XsltView.
+# Not used: the app has no XSLT views (REST JSON API only).
+CVE-2026-47884 exp:2027-06-30
+
+# GHSA-549f-4rpc-3rw9 (MODERATE): XSS via EscapedErrors in server-rendered views.
+# Not used: no server-rendered HTML views; the web UI is a separate Next.js app.
+CVE-2026-59281 exp:2027-06-30

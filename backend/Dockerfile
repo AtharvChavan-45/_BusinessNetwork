@@ -8,6 +8,8 @@ COPY src ./src
 RUN --mount=type=cache,target=/root/.m2 mvn -q -B -DskipTests package && cp target/fbn-backend-*.jar /app.jar
 
 FROM eclipse-temurin:21-jre
+# Apply Ubuntu security updates published after the base image was built (e.g. glibc fixes).
+RUN apt-get update && apt-get upgrade -y --no-install-recommends && rm -rf /var/lib/apt/lists/*
 RUN groupadd --system fbn && useradd --system --gid fbn --home /app fbn && mkdir -p /app/data/uploads && chown -R fbn:fbn /app
 WORKDIR /app
 COPY --from=build /app.jar /app/app.jar

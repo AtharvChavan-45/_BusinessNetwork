@@ -136,7 +136,7 @@ jobs:
       - run: docker build -t fbn-backend:ci backend
       - run: docker build -t fbn-web:ci web
       - name: Trivy filesystem scan (dependencies, secrets, misconfig)
-        uses: aquasecurity/trivy-action@0.28.0
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
         with:
           scan-type: fs
           scan-ref: .
@@ -147,8 +147,8 @@ jobs:
         if: always()
         with: { sarif_file: trivy-fs.sarif, category: trivy-fs }
       - name: Trivy image scan (backend)
-        uses: aquasecurity/trivy-action@0.28.0
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
         with: { image-ref: "fbn-backend:ci", severity: "CRITICAL,HIGH", ignore-unfixed: true, exit-code: "1" }
       - name: Trivy image scan (web)
-        uses: aquasecurity/trivy-action@0.28.0
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
         with: { image-ref: "fbn-web:ci", severity: "CRITICAL,HIGH", ignore-unfixed: true, exit-code: "1" }

@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+.timeline { display: flex; gap: 6px; margin: 4px 0 26px; }
+.timeline div { flex: 1; border-radius: 12px; padding: 8px 10px; font-size: 14px; font-weight: 600; line-height: 1.25; }
+.timeline small { display: block; font-weight: 500; opacity: .75; font-size: 12.5px; }
+.lane { display: grid; grid-template-columns: 250px 1fr; gap: 18px; margin-bottom: 16px; align-items: stretch; }
+.who { border-radius: 26px; padding: 18px; display: flex; flex-direction: column; gap: 6px; }
+.who .emoji { font-size: 40px; }
+.who h2 { font-size: 25px; }
+.who .acct { font-family: ui-monospace, Menlo, monospace; font-size: 13.5px; background: rgb(255 255 255 / .7); border-radius: 8px; padding: 4px 8px; width: fit-content; }
+.who .time { font-size: 15px; font-weight: 700; }
+.flow { background: #fff; border: 1.5px solid var(--line); border-radius: 26px; padding: 16px 18px; display: flex; flex-direction: column; gap: 12px; }
+.steps { display: flex; flex-wrap: wrap; align-items: stretch; gap: 8px; row-gap: 12px; }
+.st { position: relative; background: var(--paper); border: 1.5px solid var(--line); border-radius: 16px; padding: 10px 12px 10px 40px; min-width: 150px; max-width: 230px; font-size: 14px; line-height: 1.3; }
+.st b { display: block; font-size: 15.5px; }
+.st span { color: var(--muted); }
+.st i { position: absolute; left: 10px; top: 10px; font-style: normal; width: 22px; height: 22px; border-radius: 50%; background: var(--coral); font-weight: 700; font-size: 12.5px; display: grid; place-items: center; }
+.st.key { border: 2px solid var(--coral-ink); background: var(--coral-soft); }
+.arr { display: grid; place-items: center; color: var(--coral-ink); font-weight: 700; font-size: 20px; }
+.say { font-size: 15.5px; background: var(--amber); color: var(--amber-ink); border-radius: 12px; padding: 8px 12px; }
+.say b { color: var(--ink); }
+.tips { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 20px; }
+.tip { display: flex; gap: 10px; font-size: 15px; line-height: 1.38; }
+.tip .emoji { font-size: 28px; }
+.tip b { display: block; font-size: 16.5px; }
+.c0 { background: var(--lav); color: var(--lav-ink); } .c1 { background: var(--coral-soft); color: var(--coral-ink); }
+.c2 { background: var(--sky); color: var(--sky-ink); } .c3 { background: var(--amber); color: var(--amber-ink); }
+.c4 { background: var(--sage); color: var(--sage-ink); } .c5 { background: #f3e8f7; color: #6b3d80; }
+.c6 { background: var(--stone); color: #fff; } .c7 { background: #e9e6e1; color: var(--ink); }
+.c6 .acct { background: rgb(255 255 255 / .15); }
+</style></head>
+<body>
+<header>
+  <div>
+    <h1>Demo video: click-by-click <span class="hand">storyboard</span></h1>
+    <p class="sub">Record the roles in this order and the video tells one story: a customer books → admin assigns → worker does the job → owners vote → accountant closes the books → super admin proves nothing was tampered with. About 8–9 minutes.</p>
+  </div>
+  <div class="brand"><span class="dot"></span>Friends Business Network</div>
+</header>
+
+<div class="timeline">
+  <div class="c0">0 · Intro<small>0:00–1:00</small></div>
+  <div class="c1">1 · Customer<small>1:00–2:30</small></div>
+  <div class="c2">2 · Admin<small>2:30–3:45</small></div>
+  <div class="c3">3 · Worker<small>3:45–4:30</small></div>
+  <div class="c4">4 · Shareholder<small>4:30–5:30</small></div>
+  <div class="c5">5 · Accountant<small>5:30–6:45</small></div>
+  <div class="c6">6 · Super Admin<small>6:45–8:00</small></div>
+  <div class="c7">7 · Wrap-up<small>8:00–8:30</small></div>
+</div>
+
+<div class="lane"><div class="who c0"><span class="emoji">🌐</span><h2>0 · Intro</h2><span class="acct">no login</span><span class="time">⏱ 0:00 – 1:00</span></div>
+<div class="flow"><div class="steps">
+  <div class="st"><i>1</i><b>Landing page</b><span>hero, photos, “How it works”</span></div><span class="arr">→</span>
+  <div class="st key"><i>2</i><b>Tap मराठी</b><span>whole site switches; tap EN back</span></div><span class="arr">→</span>
+  <div class="st"><i>3</i><b>☀️ / 🌙 icon</b><span>show dark mode</span></div><span class="arr">→</span>
+  <div class="st"><i>4</i><b>Services</b><span>search “tractor”, photo cards</span></div><span class="arr">→</span>
+  <div class="st"><i>5</i><b>Open a service</b><span>gallery + credits, colour calendar</span></div><span class="arr">→</span>
+  <div class="st"><i>6</i><b>Sign in</b><span>go to login page</span></div>
+</div><div class="say">💬 <b>Say:</b> “Friends in a village run tractor, tent and catering businesses together. This app replaces notebooks and phone calls, in English or Marathi.”</div></div></div>
+
+<div class="lane"><div class="who c1"><span class="emoji">🧑‍🌾</span><h2>1 · Customer</h2><span class="acct">customer1</span><span class="time">⏱ 1:00 – 2:30</span></div>
+<div class="flow"><div class="steps">
+  <div class="st"><i>1</i><b>Sign in</b><span>email + password</span></div><span class="arr">→</span>
+  <div class="st"><i>2</i><b>Dashboard</b><span>bookings, total paid, outstanding</span></div><span class="arr">→</span>
+  <div class="st"><i>3</i><b>Book a service</b><span>choose “Chair rental (Demo)”</span></div><span class="arr">→</span>
+  <div class="st"><i>4</i><b>Pick a green date</b><span>explain green / yellow / red</span></div><span class="arr">→</span>
+  <div class="st"><i>5</i><b>Quantity 50</b><span>Check price & availability</span></div><span class="arr">→</span>
+  <div class="st key"><i>6</i><b>Confirm booking</b><span>booking number appears</span></div><span class="arr">→</span>
+  <div class="st key"><i>7</i><b>Pay online</b><span>sandbox: status → Paid</span></div><span class="arr">→</span>
+  <div class="st"><i>8</i><b>My bookings</b><span>open it → Invoice (PDF)</span></div>
+</div><div class="say">💬 <b>Say:</b> “Two people can't book the last items at once: the database locks the row. Booking, payment and accounts are saved together, all or nothing.”</div></div></div>
+
+<div class="lane"><div class="who c2"><span class="emoji">🛠️</span><h2>2 · Admin</h2><span class="acct">admin</span><span class="time">⏱ 2:30 – 3:45</span></div>
+<div class="flow"><div class="steps">
+  <div class="st"><i>1</i><b>Dashboard</b><span>Operations dashboard</span></div><span class="arr">→</span>
+  <div class="st key"><i>2</i><b>Bookings</b><span>open the customer's new booking</span></div><span class="arr">→</span>
+  <div class="st key"><i>3</i><b>Assign worker</b><span>choose a worker → saved</span></div><span class="arr">→</span>
+  <div class="st"><i>4</i><b>Services & pricing</b><span>7 pricing models</span></div><span class="arr">→</span>
+  <div class="st"><i>5</i><b>Photos button</b><span>edit a service's photo gallery</span></div><span class="arr">→</span>
+  <div class="st"><i>6</i><b>Assets</b><span>tractors, tents, stock counts</span></div><span class="arr">→</span>
+  <div class="st"><i>7</i><b>Attendance & work</b><span>verify a worker's attendance</span></div>
+</div><div class="say">💬 <b>Say:</b> “The admin runs daily operations: confirms bookings, assigns workers and verifies attendance before it counts for pay.”</div></div></div>
+
+<div class="lane"><div class="who c3"><span class="emoji">👷</span><h2>3 · Worker</h2><span class="acct">worker1</span><span class="time">⏱ 3:45 – 4:30</span></div>
+<div class="flow"><div class="steps">
+  <div class="st"><i>1</i><b>Dashboard</b><span>today's jobs, days present</span></div><span class="arr">→</span>
+  <div class="st key"><i>2</i><b>Attendance & leave</b><span>Check in (and Request leave)</span></div><span class="arr">→</span>
+  <div class="st"><i>3</i><b>My work</b><span>Start a job → Submit completed work</span></div><span class="arr">→</span>
+  <div class="st"><i>4</i><b>Earnings & salary</b><span>estimated pay; no Approve button</span></div>
+</div><div class="say">💬 <b>Say:</b> “Pay comes only from verified attendance and work, with 6 salary models. Nobody can approve their own salary.”</div></div></div>
+
+<div class="lane"><div class="who c4"><span class="emoji">🤝</span><h2>4 · Shareholder</h2><span class="acct">f1 (20%)</span><span class="time">⏱ 4:30 – 5:30</span></div>
+<div class="flow"><div class="steps">
+  <div class="st"><i>1</i><b>Dashboard</b><span>my shares, company profit</span></div><span class="arr">→</span>
+  <div class="st"><i>2</i><b>My shareholding</b><span>certificates, investments</span></div><span class="arr">→</span>
+  <div class="st"><i>3</i><b>Approvals & votes</b><span>“Waiting for your vote”</span></div><span class="arr">→</span>
+  <div class="st"><i>4</i><b>Mobile Flour Mill (Demo)</b><span>details + progress bar</span></div><span class="arr">→</span>
+  <div class="st key"><i>5</i><b>Approve + comment</b><span>bar jumps by 20%</span></div><span class="arr">→</span>
+  <div class="st"><i>6</i><b>Businesses</b><span>proposals start as votes</span></div>
+</div><div class="say">💬 <b>Say:</b> “Big decisions need 80% of the votes, weighted by shares. Votes are final and recorded in the audit chain.”</div></div></div>
+
+<div class="lane"><div class="who c5"><span class="emoji">🧮</span><h2>5 · Accountant</h2><span class="acct">accountant</span><span class="time">⏱ 5:30 – 6:45</span></div>
+<div class="flow"><div class="steps">
+  <div class="st"><i>1</i><b>Dashboard</b><span>revenue vs expenses charts</span></div><span class="arr">→</span>
+  <div class="st"><i>2</i><b>Journal entries</b><span>the customer's payment entry</span></div><span class="arr">→</span>
+  <div class="st key"><i>3</i><b>Financial statements</b><span>Trial balance → “Balanced”</span></div><span class="arr">→</span>
+  <div class="st"><i>4</i><b>Expenses</b><span>add fuel ₹2,000</span></div><span class="arr">→</span>
+  <div class="st key"><i>5</i><b>Monthly closing</b><span>pick a past month → Run closing → PDF</span></div><span class="arr">→</span>
+  <div class="st"><i>6</i><b>Reports</b><span>download CSV</span></div>
+</div><div class="say">💬 <b>Say:</b> “Every rupee is double-entry. The database itself refuses an unbalanced entry, and posted entries can't be edited, only reversed.”</div></div></div>
+
+<div class="lane"><div class="who c6"><span class="emoji">👑</span><h2>6 · Super Admin</h2><span class="acct">superadmin</span><span class="time">⏱ 6:45 – 8:00</span></div>
+<div class="flow"><div class="steps">
+  <div class="st"><i>1</i><b>Dashboard</b><span>everything in one view</span></div><span class="arr">→</span>
+  <div class="st"><i>2</i><b>Users & roles</b><span>one person, several roles</span></div><span class="arr">→</span>
+  <div class="st"><i>3</i><b>System settings</b><span>approval % per decision</span></div><span class="arr">→</span>
+  <div class="st"><i>4</i><b>Documents → Upload</b><span>see its SHA-256 fingerprint</span></div><span class="arr">→</span>
+  <div class="st"><i>5</i><b>Audit log</b><span>who changed what, when, IP</span></div><span class="arr">→</span>
+  <div class="st key"><i>6</i><b>Blockchain audit</b><span>today's events at the top</span></div><span class="arr">→</span>
+  <div class="st key"><i>7</i><b>Verify local chain</b><span>“Intact”: nothing tampered</span></div>
+</div><div class="say">💬 <b>Say:</b> “Every important event gets a fingerprint linked to the previous one. One click proves nobody changed old votes or payments. Only hashes go on the blockchain, never personal data.”</div></div></div>
+
+<div class="lane"><div class="who c7"><span class="emoji">🎬</span><h2>7 · Wrap-up</h2><span class="acct">slides / GitHub</span><span class="time">⏱ 8:00 – 8:30</span></div>
+<div class="flow"><div class="steps">
+  <div class="st"><i>1</i><b>System design image</b><span>apps → API → database</span></div><span class="arr">→</span>
+  <div class="st"><i>2</i><b>Tech stack image</b><span>ACID + free hosting</span></div><span class="arr">→</span>
+  <div class="st"><i>3</i><b>GitHub → Actions</b><span>green checks: tests + security scan</span></div><span class="arr">→</span>
+  <div class="st"><i>4</i><b>Thank you</b><span>live link on screen</span></div>
+</div><div class="say">💬 <b>Say:</b> “Built with Next.js, React Native, Spring Boot and PostgreSQL; tested and security-scanned on every push; deployed for ₹0.”</div></div></div>
+
+<div class="card tips">
+  <div class="tip"><span class="emoji">⏰</span><div><b>Wake it first</b>Open the site 2 minutes before recording; the free backend sleeps when idle.</div></div>
+  <div class="tip"><span class="emoji">🕵️</span><div><b>Use an incognito window</b>Clean screen, no saved logins. Sign out between roles (👤 → Sign out).</div></div>
+  <div class="tip"><span class="emoji">🔒</span><div><b>Hide the password</b>Type it off-camera or paste it; never say it aloud or show your DEMO_ACCOUNTS file.</div></div>
+  <div class="tip"><span class="emoji">🔍</span><div><b>Zoom to 110–125%</b>Bigger text reads better in video. Move the mouse slowly and pause on the highlighted (coral) steps.</div></div>
+</div>
+
+<footer><span>Coral-bordered steps are the key moments to pause on. All data shown is fictional demo data.</span><span>Live: business-network-three.vercel.app</span></footer>
+</body></html>
